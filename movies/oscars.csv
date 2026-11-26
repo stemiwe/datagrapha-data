@@ -1,0 +1,430 @@
+n,date,award,winner,film,article,detail
+47,1975-04-08,picture,The Godfather Part II,The Godfather Part II,,"Francis Ford Coppola, producer; Gray Frederickson and Fred Roos, co–producers"
+47,1975-04-08,director,Francis Ford Coppola,The Godfather Part II,Francis Ford Coppola,The Godfather Part II
+47,1975-04-08,actor,Art Carney,Harry and Tonto,Art Carney,Harry and Tonto as Harry Coombes
+47,1975-04-08,actress,Ellen Burstyn,Alice Doesn't Live Here Anymore,Ellen Burstyn,Alice Doesn't Live Here Anymore as Alice Hyatt
+47,1975-04-08,supp_actor,Robert De Niro,The Godfather Part II,Robert De Niro,The Godfather Part II as Vito Corleone
+47,1975-04-08,supp_actress,Ingrid Bergman,Murder on the Orient Express,Ingrid Bergman,Murder on the Orient Express as Greta Ohlsson
+47,1975-04-08,most,The Godfather Part II,The Godfather Part II,,6
+48,1976-03-29,picture,One Flew Over the Cuckoo's Nest,One Flew Over the Cuckoo's Nest,,"Michael Douglas and Saul Zaentz, producers"
+48,1976-03-29,director,Miloš Forman,One Flew Over the Cuckoo's Nest,Miloš Forman,One Flew Over the Cuckoo's Nest
+48,1976-03-29,actor,Jack Nicholson,One Flew Over the Cuckoo's Nest,Jack Nicholson,One Flew Over the Cuckoo's Nest as Randle Patrick McMurphy
+48,1976-03-29,actress,Louise Fletcher,One Flew Over the Cuckoo's Nest,Louise Fletcher,One Flew Over the Cuckoo's Nest as Nurse Mildred Ratched
+48,1976-03-29,supp_actor,George Burns,The Sunshine Boys,George Burns,The Sunshine Boys as Al Lewis
+48,1976-03-29,supp_actress,Lee Grant,Shampoo,Lee Grant,Shampoo as Felicia Karpf
+48,1976-03-29,most,One Flew Over the Cuckoo's Nest,One Flew Over the Cuckoo's Nest,,5
+49,1977-03-28,picture,Rocky,Rocky,,"Robert Chartoff and Irwin Winkler, producers"
+49,1977-03-28,director,John G. Avildsen,Rocky,John G. Avildsen,Rocky
+49,1977-03-28,actor,Peter Finch,Network,Peter Finch,Network as Howard Beale (posthumous award)
+49,1977-03-28,actress,Faye Dunaway,Network,Faye Dunaway,Network as Diana Christensen
+49,1977-03-28,supp_actor,Jason Robards,All the President's Men,Jason Robards,All the President's Men as Ben Bradlee
+49,1977-03-28,supp_actress,Beatrice Straight,Network,Beatrice Straight,Network as Louise Schumacher
+49,1977-03-28,most,All the President's Men,All the President's Men,,4
+50,1978-04-03,picture,Annie Hall,Annie Hall,,"Charles H. Joffe, producer"
+50,1978-04-03,director,Woody Allen,Annie Hall,Woody Allen,Annie Hall
+50,1978-04-03,actor,Richard Dreyfuss,The Goodbye Girl,Richard Dreyfuss,The Goodbye Girl as Elliot Garfield
+50,1978-04-03,actress,Diane Keaton,Annie Hall,Diane Keaton,Annie Hall as Annie Hall
+50,1978-04-03,supp_actor,Jason Robards,Julia,Jason Robards,Julia as Dashiell Hammett
+50,1978-04-03,supp_actress,Vanessa Redgrave,Julia,Vanessa Redgrave,Julia as Julia
+50,1978-04-03,effects,Star Wars,Star Wars,,"John Stears, John Dykstra, Richard Edlund, Grant McCune and Robert Blalack"
+51,1979-04-09,picture,The Deer Hunter,The Deer Hunter,,"Barry Spikings, Michael Deeley, Michael Cimino and John Peverall, producers"
+51,1979-04-09,director,Michael Cimino,The Deer Hunter,Michael Cimino,The Deer Hunter
+51,1979-04-09,actor,Jon Voight,Coming Home,Jon Voight,Coming Home as Luke Martin
+51,1979-04-09,actress,Jane Fonda,Coming Home,Jane Fonda,Coming Home as Sally Hyde
+51,1979-04-09,supp_actor,Christopher Walken,The Deer Hunter,Christopher Walken,"The Deer Hunter as Corporal Nikanor ""Nick"" Chevotarevich"
+51,1979-04-09,supp_actress,Maggie Smith,California Suite,Maggie Smith,California Suite as Diana Barrie
+51,1979-04-09,most,The Deer Hunter,The Deer Hunter,,5
+52,1980-04-14,picture,Kramer vs. Kramer,Kramer vs. Kramer,,"Stanley R. Jaffe, producer"
+52,1980-04-14,director,Robert Benton,Kramer vs. Kramer,Robert Benton,Kramer vs. Kramer
+52,1980-04-14,actor,Dustin Hoffman,Kramer vs. Kramer,Dustin Hoffman,Kramer vs. Kramer as Ted Kramer
+52,1980-04-14,actress,Sally Field,Norma Rae,Sally Field,Norma Rae as Norma Rae Webster
+52,1980-04-14,supp_actor,Melvyn Douglas,Being There,Melvyn Douglas,Being There as Ben Rand
+52,1980-04-14,supp_actress,Meryl Streep,Kramer vs. Kramer,Meryl Streep,Kramer vs. Kramer as Joanna Kramer
+52,1980-04-14,effects,Alien,Alien,,"H. R. Giger, Carlo Rambaldi, Brian Johnson, Nick Allder and Dennis Ayling"
+53,1981-03-31,picture,Ordinary People,Ordinary People,,"Ronald L. Schwary, producer"
+53,1981-03-31,director,Robert Redford,Ordinary People,Robert Redford,Ordinary People
+53,1981-03-31,actor,Robert De Niro,Raging Bull,Robert De Niro,Raging Bull as Jake LaMotta
+53,1981-03-31,actress,Sissy Spacek,Coal Miner's Daughter,Sissy Spacek,Coal Miner's Daughter as Loretta Lynn
+53,1981-03-31,supp_actor,Timothy Hutton,Ordinary People,Timothy Hutton,Ordinary People as Conrad Jarrett
+53,1981-03-31,supp_actress,Mary Steenburgen,Melvin and Howard,Mary Steenburgen,Melvin and Howard as Lynda West Dummar
+54,1982-03-29,picture,Chariots of Fire,Chariots of Fire,,"David Puttnam, producer"
+54,1982-03-29,director,Warren Beatty,Reds,Warren Beatty,Reds
+54,1982-03-29,actor,Henry Fonda,On Golden Pond,Henry Fonda,On Golden Pond as Norman Thayer Jr.
+54,1982-03-29,actress,Katharine Hepburn,On Golden Pond,Katharine Hepburn,On Golden Pond as Ethel Thayer
+54,1982-03-29,supp_actor,John Gielgud,Arthur,John Gielgud,Arthur as Hobson
+54,1982-03-29,supp_actress,Maureen Stapleton,Reds,Maureen Stapleton,Reds as Emma Goldman
+54,1982-03-29,effects,Raiders of the Lost Ark,Raiders of the Lost Ark,,"Richard Edlund, Kit West, Bruce Nicholson and Joe Johnston"
+55,1983-04-11,picture,Gandhi,Gandhi,,"Richard Attenborough, producer"
+55,1983-04-11,director,Richard Attenborough,Gandhi,Richard Attenborough,Gandhi
+55,1983-04-11,actor,Ben Kingsley,Gandhi,Ben Kingsley,Gandhi as Mahatma Gandhi
+55,1983-04-11,actress,Meryl Streep,Sophie's Choice,Meryl Streep,"Sophie's Choice as Zofia ""Sophie"" Zawistowski"
+55,1983-04-11,supp_actor,Louis Gossett Jr.,An Officer and a Gentleman,Louis Gossett Jr.,An Officer and a Gentleman as Gunnery Sergeant Emil Foley
+55,1983-04-11,supp_actress,Jessica Lange,Tootsie,Jessica Lange,Tootsie as Julie Nichols
+55,1983-04-11,effects,E.T. the Extra-Terrestrial,E.T. the Extra-Terrestrial,,"Carlo Rambaldi, Dennis Muren and Kenneth F. Smith"
+55,1983-04-11,most,Gandhi,Gandhi,,8
+56,1984-04-09,picture,Terms of Endearment,Terms of Endearment,,"James L. Brooks, producer"
+56,1984-04-09,director,James L. Brooks,Terms of Endearment,James L. Brooks,Terms of Endearment
+56,1984-04-09,actor,Robert Duvall,Tender Mercies,Robert Duvall,Tender Mercies as Mac Sledge
+56,1984-04-09,actress,Shirley MacLaine,Terms of Endearment,Shirley MacLaine,Terms of Endearment as Aurora Greenway
+56,1984-04-09,supp_actor,Jack Nicholson,Terms of Endearment,Jack Nicholson,Terms of Endearment as Garrett Breedlove
+56,1984-04-09,supp_actress,Linda Hunt,The Year of Living Dangerously,Linda Hunt,The Year of Living Dangerously as Billy Kwan
+56,1984-04-09,most,Terms of Endearment,Terms of Endearment,,5
+57,1985-03-25,picture,Amadeus,Amadeus,,"Saul Zaentz, producer"
+57,1985-03-25,director,Miloš Forman,Amadeus,Miloš Forman,Amadeus
+57,1985-03-25,actor,F. Murray Abraham,Amadeus,F. Murray Abraham,Amadeus as Antonio Salieri
+57,1985-03-25,actress,Sally Field,Places in the Heart,Sally Field,Places in the Heart as Edna Spalding
+57,1985-03-25,supp_actor,Haing S. Ngor,The Killing Fields,Haing S. Ngor,The Killing Fields as Dith Pran
+57,1985-03-25,supp_actress,Peggy Ashcroft,A Passage to India,Peggy Ashcroft,A Passage to India as Mrs. Moore
+57,1985-03-25,effects,Indiana Jones and the Temple of Doom,Indiana Jones and the Temple of Doom,,"Dennis Muren, Michael J. McAlister, Lorne Peterson and George Gibbs"
+57,1985-03-25,most,Amadeus,Amadeus,,8
+58,1986-03-24,picture,Out of Africa,Out of Africa,,"Sydney Pollack, producer"
+58,1986-03-24,director,Sydney Pollack,Out of Africa,Sydney Pollack,Out of Africa
+58,1986-03-24,actor,William Hurt,Kiss of the Spider Woman,William Hurt,Kiss of the Spider Woman as Luis Molina
+58,1986-03-24,actress,Geraldine Page,The Trip to Bountiful,Geraldine Page,The Trip to Bountiful as Carrie Watts
+58,1986-03-24,supp_actor,Don Ameche,Cocoon,Don Ameche,Cocoon as Arthur Selwyn
+58,1986-03-24,supp_actress,Anjelica Huston,Prizzi's Honor,Anjelica Huston,Prizzi's Honor as Maerose Prizzi
+58,1986-03-24,effects,Cocoon,Cocoon,,"Ken Ralston, Ralph McQuarrie, Scott Farrar and David Berry"
+58,1986-03-24,most,Out of Africa,Out of Africa,,7
+59,1987-03-30,picture,Platoon,Platoon,,"Arnold Kopelson, producer"
+59,1987-03-30,director,Oliver Stone,Platoon,Oliver Stone,Platoon
+59,1987-03-30,actor,Paul Newman,The Color of Money,Paul Newman,"The Color of Money as ""Fast Eddie"" Felson"
+59,1987-03-30,actress,Marlee Matlin,Children of a Lesser God,Marlee Matlin,Children of a Lesser God as Sarah Norman
+59,1987-03-30,supp_actor,Michael Caine,Hannah and Her Sisters,Michael Caine,Hannah and Her Sisters as Elliot
+59,1987-03-30,supp_actress,Dianne Wiest,Hannah and Her Sisters,Dianne Wiest,Hannah and Her Sisters as Holly
+59,1987-03-30,effects,Aliens,Aliens,,"Robert Skotak, Stan Winston, John Richardson, and Suzanne M. Benson"
+59,1987-03-30,most,Platoon,Platoon,,4
+60,1988-04-11,picture,The Last Emperor,The Last Emperor,,"Jeremy Thomas, producer"
+60,1988-04-11,director,Bernardo Bertolucci,The Last Emperor,Bernardo Bertolucci,The Last Emperor
+60,1988-04-11,actor,Michael Douglas,Wall Street,Michael Douglas,Wall Street as Gordon Gekko
+60,1988-04-11,actress,Cher,Moonstruck,Cher,Moonstruck as Loretta Castorini
+60,1988-04-11,supp_actor,Sean Connery,The Untouchables,Sean Connery,The Untouchables as Jim Malone
+60,1988-04-11,supp_actress,Olympia Dukakis,Moonstruck,Olympia Dukakis,Moonstruck as Rose Castorini
+60,1988-04-11,effects,Innerspace,Innerspace,,"Dennis Muren, Bill George, Harley Jessup, and Kenneth F. Smith"
+60,1988-04-11,most,The Last Emperor,The Last Emperor,,9
+61,1989-03-29,picture,Rain Man,Rain Man,,"Mark Johnson, producer"
+61,1989-03-29,director,Barry Levinson,Rain Man,Barry Levinson,Rain Man
+61,1989-03-29,actor,Dustin Hoffman,Rain Man,Dustin Hoffman,Rain Man as Raymond Babbitt
+61,1989-03-29,actress,Jodie Foster,The Accused,Jodie Foster,The Accused as Sarah Tobias
+61,1989-03-29,supp_actor,Kevin Kline,A Fish Called Wanda,Kevin Kline,A Fish Called Wanda as Otto West
+61,1989-03-29,supp_actress,Geena Davis,The Accidental Tourist,Geena Davis,The Accidental Tourist as Muriel Pritchett
+61,1989-03-29,effects,Who Framed Roger Rabbit,Who Framed Roger Rabbit,,"Ken Ralston, Richard Williams, Edward Jones, and George Gibbs"
+61,1989-03-29,most,Rain Man,Rain Man,,4
+62,1990-03-26,picture,Driving Miss Daisy,Driving Miss Daisy,,"Richard D. Zanuck and Lili Fini Zanuck, producers"
+62,1990-03-26,director,Oliver Stone,Born on the Fourth of July,Oliver Stone,Born on the Fourth of July
+62,1990-03-26,actor,Daniel Day-Lewis,My Left Foot,Daniel Day-Lewis,My Left Foot as Christy Brown
+62,1990-03-26,actress,Jessica Tandy,Driving Miss Daisy,Jessica Tandy,Driving Miss Daisy as Daisy Werthan
+62,1990-03-26,supp_actor,Denzel Washington,Glory,Denzel Washington,Glory as Pvt. Silas Trip
+62,1990-03-26,supp_actress,Brenda Fricker,My Left Foot,Brenda Fricker,My Left Foot as Bridget Fagan Brown
+62,1990-03-26,effects,The Abyss,The Abyss,,"Dennis Muren, Hoyt Yeatman, John Bruno and Dennis Skotak"
+62,1990-03-26,most,Driving Miss Daisy,Driving Miss Daisy,,4
+63,1991-03-25,picture,Dances With Wolves,Dances With Wolves,,"Jim Wilson and Kevin Costner, producers"
+63,1991-03-25,director,Kevin Costner,Dances With Wolves,Kevin Costner,Dances With Wolves
+63,1991-03-25,actor,Jeremy Irons,Reversal of Fortune,Jeremy Irons,Reversal of Fortune as Claus von Bülow
+63,1991-03-25,actress,Kathy Bates,Misery,Kathy Bates,Misery as Annie Wilkes
+63,1991-03-25,supp_actor,Joe Pesci,Goodfellas,Joe Pesci,Goodfellas as Tommy DeVito
+63,1991-03-25,supp_actress,Whoopi Goldberg,Ghost,Whoopi Goldberg,Ghost as Oda Mae Brown
+63,1991-03-25,most,Dances With Wolves,Dances With Wolves,,7
+64,1992-03-30,picture,The Silence of the Lambs,The Silence of the Lambs,,"Edward Saxon, Kenneth Utt and Ron Bozman, producers"
+64,1992-03-30,director,Jonathan Demme,The Silence of the Lambs,Jonathan Demme,The Silence of the Lambs
+64,1992-03-30,actor,Anthony Hopkins,The Silence of the Lambs,Anthony Hopkins,The Silence of the Lambs as Dr. Hannibal Lecter
+64,1992-03-30,actress,Jodie Foster,The Silence of the Lambs,Jodie Foster,The Silence of the Lambs as Clarice Starling
+64,1992-03-30,supp_actor,Jack Palance,City Slickers,Jack Palance,City Slickers as Curly Washburn
+64,1992-03-30,supp_actress,Mercedes Ruehl,The Fisher King,Mercedes Ruehl,The Fisher King as Anne Napolitano
+64,1992-03-30,effects,Terminator 2: Judgment Day,Terminator 2: Judgment Day,,"Dennis Muren, Stan Winston, Gene Warren Jr. and Robert Skotak"
+64,1992-03-30,most,The Silence of the Lambs,The Silence of the Lambs,,5
+65,1993-03-29,picture,Unforgiven,Unforgiven,,"Clint Eastwood, producer"
+65,1993-03-29,director,Clint Eastwood,Unforgiven,Clint Eastwood,Unforgiven
+65,1993-03-29,actor,Al Pacino,Scent of a Woman,Al Pacino,Scent of a Woman as Lieutenant Colonel Frank Slade
+65,1993-03-29,actress,Emma Thompson,Howards End,Emma Thompson,Howards End as Margaret Schlegel
+65,1993-03-29,supp_actor,Gene Hackman,Unforgiven,Gene Hackman,Unforgiven as Little Bill Daggett
+65,1993-03-29,supp_actress,Marisa Tomei,My Cousin Vinny,Marisa Tomei,My Cousin Vinny as Mona Lisa Vito
+65,1993-03-29,effects,Death Becomes Her,Death Becomes Her,,"Ken Ralston, Doug Chiang, Douglas Smythe and Tom Woodruff Jr."
+65,1993-03-29,most,Unforgiven,Unforgiven,,4
+66,1994-03-21,picture,Schindler's List,Schindler's List,,"Steven Spielberg, Gerald R. Molen, and Branko Lustig, producers"
+66,1994-03-21,director,Steven Spielberg,Schindler's List,Steven Spielberg,Schindler's List
+66,1994-03-21,actor,Tom Hanks,Philadelphia,Tom Hanks,Philadelphia as Andrew Beckett
+66,1994-03-21,actress,Holly Hunter,The Piano,Holly Hunter,The Piano as Ada McGrath
+66,1994-03-21,supp_actor,Tommy Lee Jones,The Fugitive,Tommy Lee Jones,The Fugitive as U.S. Marshal Samuel Gerard
+66,1994-03-21,supp_actress,Anna Paquin,The Piano,Anna Paquin,The Piano as Flora McGrath
+66,1994-03-21,effects,Jurassic Park,Jurassic Park,,"Dennis Muren, Stan Winston, Phil Tippett, and Michael Lantieri"
+66,1994-03-21,most,Schindler's List,Schindler's List,,7
+67,1995-03-27,picture,Forrest Gump,Forrest Gump,,"Wendy Finerman, Steve Tisch and Steve Starkey, producers"
+67,1995-03-27,director,Robert Zemeckis,Forrest Gump,Robert Zemeckis,Forrest Gump
+67,1995-03-27,actor,Tom Hanks,Forrest Gump,Tom Hanks,Forrest Gump as Forrest Gump
+67,1995-03-27,actress,Jessica Lange,Blue Sky,Jessica Lange,Blue Sky as Carly Marshall
+67,1995-03-27,supp_actor,Martin Landau,Ed Wood,Martin Landau,Ed Wood as Bela Lugosi
+67,1995-03-27,supp_actress,Dianne Wiest,Bullets Over Broadway,Dianne Wiest,Bullets Over Broadway as Helen Sinclair
+67,1995-03-27,effects,Forrest Gump,Forrest Gump,,"Ken Ralston, George Murphy, Stephen Rosenbaum and Allen Hall"
+67,1995-03-27,most,Forrest Gump,Forrest Gump,,6
+68,1996-03-25,picture,Braveheart,Braveheart,,"Mel Gibson, Bruce Davey and Alan Ladd Jr., producers"
+68,1996-03-25,director,Mel Gibson,Braveheart,Mel Gibson,Braveheart
+68,1996-03-25,actor,Nicolas Cage,Leaving Las Vegas,Nicolas Cage,Leaving Las Vegas as Ben Sanderson
+68,1996-03-25,actress,Susan Sarandon,Dead Man Walking,Susan Sarandon,Dead Man Walking as Helen Prejean
+68,1996-03-25,supp_actor,Kevin Spacey,The Usual Suspects,Kevin Spacey,"The Usual Suspects as Roger ""Verbal"" Kint / Keyser Söze"
+68,1996-03-25,supp_actress,Mira Sorvino,Mighty Aphrodite,Mira Sorvino,Mighty Aphrodite as Linda Ash
+68,1996-03-25,effects,Babe,Babe,,"Scott E. Anderson, Charles Gibson, Neal Scanlan and John Cox"
+68,1996-03-25,most,Braveheart,Braveheart,,5
+69,1997-03-24,picture,The English Patient,The English Patient,,"Saul Zaentz, producer"
+69,1997-03-24,director,Anthony Minghella,The English Patient,Anthony Minghella,The English Patient
+69,1997-03-24,actor,Geoffrey Rush,Shine,Geoffrey Rush,Shine as David Helfgott
+69,1997-03-24,actress,Frances McDormand,Fargo,Frances McDormand,Fargo as Marge Gunderson
+69,1997-03-24,supp_actor,Cuba Gooding Jr.,Jerry Maguire,Cuba Gooding Jr.,Jerry Maguire as Rod Tidwell
+69,1997-03-24,supp_actress,Juliette Binoche,The English Patient,Juliette Binoche,The English Patient as Hana
+69,1997-03-24,effects,Independence Day,Independence Day,,"Volker Engel, Douglas Smith, Clay Pinney and Joe Viskocil"
+69,1997-03-24,most,The English Patient,The English Patient,,9
+70,1998-03-23,picture,Titanic,Titanic,,"James Cameron and Jon Landau, producers"
+70,1998-03-23,director,James Cameron,Titanic,James Cameron,Titanic
+70,1998-03-23,actor,Jack Nicholson,As Good as It Gets,Jack Nicholson,As Good as It Gets as Melvin Udall
+70,1998-03-23,actress,Helen Hunt,As Good as It Gets,Helen Hunt,As Good as It Gets as Carol Connelly
+70,1998-03-23,supp_actor,Robin Williams,Good Will Hunting,Robin Williams,Good Will Hunting as Dr. Sean Maguire
+70,1998-03-23,supp_actress,Kim Basinger,L.A. Confidential,Kim Basinger,L.A. Confidential as Lynn Bracken
+70,1998-03-23,effects,Titanic,Titanic,,"Robert Legato, Mark Lasoff, Thomas L. Fisher and Michael Kanfer"
+70,1998-03-23,most,Titanic,Titanic,,11
+71,1999-03-21,picture,Shakespeare in Love,Shakespeare in Love,,"David Parfitt, Donna Gigliotti, Harvey Weinstein, Edward Zwick and Marc Norman, producers"
+71,1999-03-21,director,Steven Spielberg,Saving Private Ryan,Steven Spielberg,Saving Private Ryan
+71,1999-03-21,actor,Roberto Benigni,Life Is Beautiful,Roberto Benigni,Life Is Beautiful as Guido Orefice
+71,1999-03-21,actress,Gwyneth Paltrow,Shakespeare in Love,Gwyneth Paltrow,Shakespeare in Love as Viola de Lesseps
+71,1999-03-21,supp_actor,James Coburn,Affliction,James Coburn,Affliction as Glen Whitehouse
+71,1999-03-21,supp_actress,Judi Dench,Shakespeare in Love,Judi Dench,Shakespeare in Love as Queen Elizabeth I of England
+71,1999-03-21,effects,What Dreams May Come,What Dreams May Come,,"Joel Hynek, Nicholas Brooks, Stuart Robertson and Kevin Mack"
+71,1999-03-21,most,Shakespeare in Love,Shakespeare in Love,,7
+72,2000-03-26,picture,American Beauty,American Beauty,,"Bruce Cohen and Dan Jinks, producers"
+72,2000-03-26,director,Sam Mendes,American Beauty,Sam Mendes,American Beauty
+72,2000-03-26,actor,Kevin Spacey,American Beauty,Kevin Spacey,American Beauty as Lester Burnham
+72,2000-03-26,actress,Hilary Swank,Boys Don't Cry,Hilary Swank,Boys Don't Cry as Brandon Teena
+72,2000-03-26,supp_actor,Michael Caine,The Cider House Rules,Michael Caine,The Cider House Rules as Dr. Wilbur Larch
+72,2000-03-26,supp_actress,Angelina Jolie,"Girl, Interrupted",Angelina Jolie,"Girl, Interrupted as Lisa Rowe"
+72,2000-03-26,effects,The Matrix,The Matrix,,"John Gaeta, Janek Sirrs, Steve Courtley and Jon Thum"
+72,2000-03-26,most,American Beauty,American Beauty,,5
+73,2001-03-25,picture,Gladiator,Gladiator,,"Douglas Wick, David Franzoni, and Branko Lustig, producers"
+73,2001-03-25,director,Steven Soderbergh,Traffic,Steven Soderbergh,Traffic
+73,2001-03-25,actor,Russell Crowe,Gladiator,Russell Crowe,Gladiator as General Maximus Decimus Meridius
+73,2001-03-25,actress,Julia Roberts,Erin Brockovich,Julia Roberts,Erin Brockovich as Erin Brockovich
+73,2001-03-25,supp_actor,Benicio del Toro,Traffic,Benicio del Toro,Traffic as Javier Rodriguez
+73,2001-03-25,supp_actress,Marcia Gay Harden,Pollock,Marcia Gay Harden,Pollock as Lee Krasner
+73,2001-03-25,effects,Gladiator,Gladiator,,"John Nelson, Neil Corbould, Tim Burke, and Rob Harvey"
+73,2001-03-25,most,Gladiator,Gladiator,,5
+74,2002-03-24,picture,A Beautiful Mind,A Beautiful Mind,,"Brian Grazer and Ron Howard, producers"
+74,2002-03-24,director,Ron Howard,A Beautiful Mind,Ron Howard,A Beautiful Mind
+74,2002-03-24,actor,Denzel Washington,Training Day,Denzel Washington,Training Day as Alonzo Harris
+74,2002-03-24,actress,Halle Berry,Monster's Ball,Halle Berry,Monster's Ball as Leticia Musgrove
+74,2002-03-24,supp_actor,Jim Broadbent,Iris,Jim Broadbent,Iris as John Bayley
+74,2002-03-24,supp_actress,Jennifer Connelly,A Beautiful Mind,Jennifer Connelly,A Beautiful Mind as Alicia de Lardé-Nash
+74,2002-03-24,animated,Shrek,Shrek,,Aron Warner
+74,2002-03-24,effects,The Lord of the Rings: The Fellowship of the Ring,The Lord of the Rings: The Fellowship of the Ring,,"Jim Rygiel, Randall William Cook, Richard Taylor and Mark Stetson"
+74,2002-03-24,most,A Beautiful Mind,A Beautiful Mind,,4
+75,2003-03-23,picture,Chicago,Chicago,,"Martin Richards, producer"
+75,2003-03-23,director,Roman Polanski,The Pianist,Roman Polanski,The Pianist
+75,2003-03-23,actor,Adrien Brody,The Pianist,Adrien Brody,The Pianist as Władysław Szpilman
+75,2003-03-23,actress,Nicole Kidman,The Hours,Nicole Kidman,The Hours as Virginia Woolf
+75,2003-03-23,supp_actor,Chris Cooper,Adaptation,Chris Cooper,Adaptation as John Laroche
+75,2003-03-23,supp_actress,Catherine Zeta-Jones,Chicago,Catherine Zeta-Jones,Chicago as Velma Kelly
+75,2003-03-23,animated,Spirited Away,Spirited Away,,Hayao Miyazaki
+75,2003-03-23,effects,The Lord of the Rings: The Two Towers,The Lord of the Rings: The Two Towers,,"Jim Rygiel, Joe Letteri, Randall William Cook, and Alex Funke"
+75,2003-03-23,most,Chicago,Chicago,,6
+76,2004-02-29,picture,The Lord of the Rings: The Return of the King,The Lord of the Rings: The Return of the King,,"Barrie M. Osborne, Peter Jackson and Fran Walsh, producers"
+76,2004-02-29,director,Peter Jackson,The Lord of the Rings: The Return of the King,Peter Jackson,The Lord of the Rings: The Return of the King
+76,2004-02-29,actor,Sean Penn,Mystic River,Sean Penn,Mystic River as Jimmy Markum
+76,2004-02-29,actress,Charlize Theron,Monster,Charlize Theron,Monster as Aileen Wuornos
+76,2004-02-29,supp_actor,Tim Robbins,Mystic River,Tim Robbins,Mystic River as Dave Boyle
+76,2004-02-29,supp_actress,Renée Zellweger,Cold Mountain,Renée Zellweger,Cold Mountain as Ruby Thewes
+76,2004-02-29,animated,Finding Nemo,Finding Nemo,,Andrew Stanton
+76,2004-02-29,effects,The Lord of the Rings: The Return of the King,The Lord of the Rings: The Return of the King,,"Jim Rygiel, Joe Letteri, Randall William Cook and Alex Funke"
+76,2004-02-29,most,The Lord of the Rings: The Return of the King,The Lord of the Rings: The Return of the King,,11
+77,2005-02-27,picture,Million Dollar Baby,Million Dollar Baby,,"Clint Eastwood, Albert S. Ruddy and Tom Rosenberg, producers"
+77,2005-02-27,director,Clint Eastwood,Million Dollar Baby,Clint Eastwood,Million Dollar Baby
+77,2005-02-27,actor,Jamie Foxx,Ray,Jamie Foxx,Ray as Ray Charles
+77,2005-02-27,actress,Hilary Swank,Million Dollar Baby,Hilary Swank,"Million Dollar Baby as Margaret ""Maggie"" Fitzgerald"
+77,2005-02-27,supp_actor,Morgan Freeman,Million Dollar Baby,Morgan Freeman,"Million Dollar Baby as Eddie ""Scrap-Iron"" Dupris"
+77,2005-02-27,supp_actress,Cate Blanchett,The Aviator,Cate Blanchett,The Aviator as Katharine Hepburn
+77,2005-02-27,animated,The Incredibles,The Incredibles,,Brad Bird
+77,2005-02-27,effects,Spider-Man 2,Spider-Man 2,,"John Dykstra, Scott Stokdyk, Anthony LaMolinara and John Frazier"
+77,2005-02-27,most,The Aviator,The Aviator,,5
+78,2006-03-05,picture,Crash,Crash,,"Paul Haggis and Cathy Schulman, producers"
+78,2006-03-05,director,Ang Lee,Brokeback Mountain,Ang Lee,Brokeback Mountain
+78,2006-03-05,actor,Philip Seymour Hoffman,Capote,Philip Seymour Hoffman,Capote as Truman Capote
+78,2006-03-05,actress,Reese Witherspoon,Walk the Line,Reese Witherspoon,Walk the Line as June Carter Cash
+78,2006-03-05,supp_actor,George Clooney,Syriana,George Clooney,Syriana as Bob Barnes
+78,2006-03-05,supp_actress,Rachel Weisz,The Constant Gardener,Rachel Weisz,The Constant Gardener as Tessa Quayle
+78,2006-03-05,animated,Wallace & Gromit: The Curse of the Were-Rabbit,Wallace & Gromit: The Curse of the Were-Rabbit,,Nick Park and Steve Box
+78,2006-03-05,effects,King Kong,King Kong,,"Joe Letteri, Brian Van't Hul, Christian Rivers and Richard Taylor"
+79,2007-02-25,picture,The Departed,The Departed,,"Graham King, producer"
+79,2007-02-25,director,Martin Scorsese,The Departed,Martin Scorsese,The Departed
+79,2007-02-25,actor,Forest Whitaker,The Last King of Scotland,Forest Whitaker,The Last King of Scotland as Idi Amin
+79,2007-02-25,actress,Helen Mirren,The Queen,Helen Mirren,The Queen as Queen Elizabeth II
+79,2007-02-25,supp_actor,Alan Arkin,Little Miss Sunshine,Alan Arkin,Little Miss Sunshine as Edwin Hoover
+79,2007-02-25,supp_actress,Jennifer Hudson,Dreamgirls,Jennifer Hudson,Dreamgirls as Effie White
+79,2007-02-25,animated,Happy Feet,Happy Feet,,George Miller
+79,2007-02-25,effects,Pirates of the Caribbean: Dead Man's Chest,Pirates of the Caribbean: Dead Man's Chest,,"John Knoll, Hal Hickel, Charles Gibson and Allen Hall"
+79,2007-02-25,most,The Departed,The Departed,,4
+80,2008-02-24,picture,No Country for Old Men,No Country for Old Men,,"Scott Rudin, Ethan Coen and Joel Coen, producers"
+80,2008-02-24,director,Joel Coen and Ethan Coen,No Country for Old Men,Coen brothers,No Country for Old Men
+80,2008-02-24,actor,Daniel Day-Lewis,There Will Be Blood,Daniel Day-Lewis,There Will Be Blood as Daniel Plainview
+80,2008-02-24,actress,Marion Cotillard,La Vie en Rose,Marion Cotillard,La Vie en Rose as Édith Piaf
+80,2008-02-24,supp_actor,Javier Bardem,No Country for Old Men,Javier Bardem,No Country for Old Men as Anton Chigurh
+80,2008-02-24,supp_actress,Tilda Swinton,Michael Clayton,Tilda Swinton,Michael Clayton as Karen Crowder
+80,2008-02-24,animated,Ratatouille,Ratatouille,,Brad Bird
+80,2008-02-24,effects,The Golden Compass,The Golden Compass,,"Michael L. Fink, Bill Westenhofer, Ben Morris and Trevor Wood"
+80,2008-02-24,most,No Country for Old Men,No Country for Old Men,,4
+81,2009-02-22,picture,Slumdog Millionaire,Slumdog Millionaire,,"Christian Colson, producer"
+81,2009-02-22,director,Danny Boyle,Slumdog Millionaire,Danny Boyle,Slumdog Millionaire
+81,2009-02-22,actor,Sean Penn,Milk,Sean Penn,Milk as Harvey Milk
+81,2009-02-22,actress,Kate Winslet,The Reader,Kate Winslet,The Reader as Hanna Schmitz
+81,2009-02-22,supp_actor,Heath Ledger†,The Dark Knight,Heath Ledger,The Dark Knight as The Joker‡ (posthumous award[a])
+81,2009-02-22,supp_actress,Penélope Cruz,Vicky Cristina Barcelona,Penélope Cruz,Vicky Cristina Barcelona as María Elena
+81,2009-02-22,animated,WALL-E,WALL-E,,Andrew Stanton
+81,2009-02-22,effects,The Curious Case of Benjamin Button,The Curious Case of Benjamin Button,,"Eric Barba, Steve Preeg, Burt Dalton and Craig Barron"
+81,2009-02-22,most,Slumdog Millionaire,Slumdog Millionaire,,8
+82,2010-03-07,picture,The Hurt Locker,The Hurt Locker,,"Kathryn Bigelow, Mark Boal, Nicolas Chartier and Greg Shapiro, producers"
+82,2010-03-07,director,Kathryn Bigelow,The Hurt Locker,Kathryn Bigelow,The Hurt Locker
+82,2010-03-07,actor,Jeff Bridges,Crazy Heart,Jeff Bridges,"Crazy Heart as Otis ""Bad"" Blake"
+82,2010-03-07,actress,Sandra Bullock,The Blind Side,Sandra Bullock,The Blind Side as Leigh Anne Tuohy
+82,2010-03-07,supp_actor,Christoph Waltz,Inglourious Basterds,Christoph Waltz,Inglourious Basterds as Col. Hans Landa
+82,2010-03-07,supp_actress,Mo'Nique,Precious: Based on the Novel 'Push' by Sapphire,Mo'Nique,Precious: Based on the Novel 'Push' by Sapphire as Mary Lee Johnston
+82,2010-03-07,animated,Up,Up,,Directed by Pete Docter
+82,2010-03-07,effects,Avatar,Avatar,,"Joe Letteri, Stephen Rosenbaum, Richard Baneham and Andrew R. Jones"
+82,2010-03-07,most,The Hurt Locker,The Hurt Locker,,6
+83,2011-02-27,picture,The King's Speech,The King's Speech,,"Iain Canning, Emile Sherman and Gareth Unwin, producers"
+83,2011-02-27,director,Tom Hooper,The King's Speech,Tom Hooper,The King's Speech
+83,2011-02-27,actor,Colin Firth,The King's Speech,Colin Firth,The King's Speech as King George VI
+83,2011-02-27,actress,Natalie Portman,Black Swan,Natalie Portman,Black Swan as Nina Sayers
+83,2011-02-27,supp_actor,Christian Bale,The Fighter,Christian Bale,The Fighter as Dicky Eklund
+83,2011-02-27,supp_actress,Melissa Leo,The Fighter,Melissa Leo,The Fighter as Alice Eklund-Ward
+83,2011-02-27,animated,Toy Story 3,Toy Story 3,,Directed by Lee Unkrich
+83,2011-02-27,effects,Inception,Inception,,"Paul Franklin, Chris Corbould, Andrew Lockley and Peter Bebb"
+83,2011-02-27,most,Inception,Inception,,4
+84,2012-02-26,picture,The Artist,The Artist,,"Thomas Langmann, producer"
+84,2012-02-26,director,Michel Hazanavicius,The Artist,Michel Hazanavicius,The Artist
+84,2012-02-26,actor,Jean Dujardin,The Artist,Jean Dujardin,The Artist as George Valentin
+84,2012-02-26,actress,Meryl Streep,The Iron Lady,Meryl Streep,The Iron Lady as Margaret Thatcher
+84,2012-02-26,supp_actor,Christopher Plummer,Beginners,Christopher Plummer,Beginners as Hal Fields
+84,2012-02-26,supp_actress,Octavia Spencer,The Help,Octavia Spencer,The Help as Minny Jackson
+84,2012-02-26,animated,Rango,Rango,,Directed by Gore Verbinski
+84,2012-02-26,effects,Hugo,Hugo,,"Rob Legato, Joss Williams, Ben Grossmann, and Alex Henning"
+84,2012-02-26,most,The Artist,The Artist,,5
+85,2013-02-24,picture,Argo,Argo,,"Grant Heslov, Ben Affleck and George Clooney, producers"
+85,2013-02-24,director,Ang Lee,Life of Pi,Ang Lee,Life of Pi
+85,2013-02-24,actor,Daniel Day-Lewis,Lincoln,Daniel Day-Lewis,Lincoln as Abraham Lincoln
+85,2013-02-24,actress,Jennifer Lawrence,Silver Linings Playbook,Jennifer Lawrence,Silver Linings Playbook as Tiffany Maxwell
+85,2013-02-24,supp_actor,Christoph Waltz,Django Unchained,Christoph Waltz,Django Unchained as Dr. King Schultz
+85,2013-02-24,supp_actress,Anne Hathaway,Les Misérables,Anne Hathaway,Les Misérables as Fantine
+85,2013-02-24,animated,Brave,Brave,,Directed by Mark Andrews and Brenda Chapman
+85,2013-02-24,effects,Life of Pi,Life of Pi,,"Bill Westenhofer, Guillaume Rocheron, Erik-Jan de Boer and Donald R. Elliott"
+85,2013-02-24,most,Life of Pi,Life of Pi,,4
+86,2014-03-02,picture,12 Years a Slave,12 Years a Slave,,"Brad Pitt, Dede Gardner, Jeremy Kleiner, Steve McQueen and Anthony Katagas, producers"
+86,2014-03-02,director,Alfonso Cuarón,Gravity,Alfonso Cuarón,Gravity
+86,2014-03-02,actor,Matthew McConaughey,Dallas Buyers Club,Matthew McConaughey,Dallas Buyers Club as Ron Woodroof
+86,2014-03-02,actress,Cate Blanchett,Blue Jasmine,Cate Blanchett,"Blue Jasmine as Jeanette ""Jasmine"" Francis"
+86,2014-03-02,supp_actor,Jared Leto,Dallas Buyers Club,Jared Leto,Dallas Buyers Club as Rayon
+86,2014-03-02,supp_actress,Lupita Nyong'o,12 Years a Slave,Lupita Nyong'o,12 Years a Slave as Patsey
+86,2014-03-02,animated,Frozen,Frozen,,"Chris Buck, Jennifer Lee and Peter Del Vecho"
+86,2014-03-02,effects,Gravity,Gravity,,"Tim Webber, Chris Lawrence, Dave Shirk and Neil Corbould"
+86,2014-03-02,most,Gravity,Gravity,,7
+87,2015-02-22,picture,Birdman or (The Unexpected Virtue of Ignorance),Birdman or (The Unexpected Virtue of Ignorance),,"Alejandro G. Iñárritu, John Lesher, and James W. Skotchdopole, producers"
+87,2015-02-22,director,Alejandro G. Iñárritu,Birdman or (The Unexpected Virtue of Ignorance),Alejandro G. Iñárritu,Birdman or (The Unexpected Virtue of Ignorance)
+87,2015-02-22,actor,Eddie Redmayne,The Theory of Everything,Eddie Redmayne,The Theory of Everything as Stephen Hawking
+87,2015-02-22,actress,Julianne Moore,Still Alice,Julianne Moore,Still Alice as Alice Howland
+87,2015-02-22,supp_actor,J. K. Simmons,Whiplash,J. K. Simmons,Whiplash as Terence Fletcher
+87,2015-02-22,supp_actress,Patricia Arquette,Boyhood,Patricia Arquette,Boyhood as Olivia Evans
+87,2015-02-22,animated,Big Hero 6,Big Hero 6,,"Don Hall, Chris Williams, and Roy Conli"
+87,2015-02-22,effects,Interstellar,Interstellar,,"Paul Franklin, Andrew Lockley, Ian Hunter, and Scott Fisher"
+87,2015-02-22,most,Birdman or (The Unexpected Virtue of Ignorance),Birdman or (The Unexpected Virtue of Ignorance),,4
+88,2016-02-28,picture,Spotlight,Spotlight,,"Michael Sugar, Steve Golin, Nicole Rocklin and Blye Pagon Faust, producers"
+88,2016-02-28,director,Alejandro G. Iñárritu,The Revenant,Alejandro G. Iñárritu,The Revenant
+88,2016-02-28,actor,Leonardo DiCaprio,The Revenant,Leonardo DiCaprio,The Revenant as Hugh Glass
+88,2016-02-28,actress,Brie Larson,Room,Brie Larson,"Room as Joy ""Ma"" Newsome"
+88,2016-02-28,supp_actor,Mark Rylance,Bridge of Spies,Mark Rylance,Bridge of Spies as Rudolf Abel
+88,2016-02-28,supp_actress,Alicia Vikander,The Danish Girl,Alicia Vikander,The Danish Girl as Gerda Wegener
+88,2016-02-28,animated,Inside Out,Inside Out,,Pete Docter and Jonas Rivera
+88,2016-02-28,effects,Ex Machina,Ex Machina,,"Andrew Whitehurst, Paul Norris, Mark Ardington and Sara Bennett"
+88,2016-02-28,most,Mad Max: Fury Road,Mad Max: Fury Road,,6
+89,2017-02-26,picture,Moonlight,Moonlight,,"Adele Romanski, Dede Gardner and Jeremy Kleiner"
+89,2017-02-26,director,Damien Chazelle,La La Land,Damien Chazelle,La La Land
+89,2017-02-26,actor,Casey Affleck,Manchester by the Sea,Casey Affleck,Manchester by the Sea as Lee Chandler
+89,2017-02-26,actress,Emma Stone,La La Land,Emma Stone,"La La Land as Amelia ""Mia"" Dolan"
+89,2017-02-26,supp_actor,Mahershala Ali,Moonlight,Mahershala Ali,Moonlight as Juan
+89,2017-02-26,supp_actress,Viola Davis,Fences,Viola Davis,Fences as Rose Maxson
+89,2017-02-26,animated,Zootopia,Zootopia,,"Byron Howard, Rich Moore and Clark Spencer"
+89,2017-02-26,effects,The Jungle Book,The Jungle Book,,"Robert Legato, Adam Valdez, Andrew R. Jones and Dan Lemmon"
+89,2017-02-26,most,La La Land,La La Land,,6
+90,2018-03-04,picture,The Shape of Water,The Shape of Water,,Guillermo del Toro and J. Miles Dale
+90,2018-03-04,director,Guillermo del Toro,The Shape of Water,Guillermo del Toro,The Shape of Water
+90,2018-03-04,actor,Gary Oldman,Darkest Hour,Gary Oldman,Darkest Hour as Winston Churchill
+90,2018-03-04,actress,Frances McDormand,"Three Billboards Outside Ebbing, Missouri",Frances McDormand,"Three Billboards Outside Ebbing, Missouri as Mildred Hayes"
+90,2018-03-04,supp_actor,Sam Rockwell,"Three Billboards Outside Ebbing, Missouri",Sam Rockwell,"Three Billboards Outside Ebbing, Missouri as Officer Jason Dixon"
+90,2018-03-04,supp_actress,Allison Janney,"I, Tonya",Allison Janney,"I, Tonya as LaVona Golden"
+90,2018-03-04,animated,Coco,Coco,,Lee Unkrich and Darla K. Anderson
+90,2018-03-04,effects,Blade Runner 2049,Blade Runner 2049,,"John Nelson, Gerd Nefzer, Paul Lambert and Richard R. Hoover"
+90,2018-03-04,most,The Shape of Water,The Shape of Water,,4
+91,2019-02-24,picture,Green Book,Green Book,,"Jim Burke, Charles B. Wessler, Brian Currie, Peter Farrelly and Nick Vallelonga"
+91,2019-02-24,director,Alfonso Cuarón,Roma,Alfonso Cuarón,Roma
+91,2019-02-24,actor,Rami Malek,Bohemian Rhapsody,Rami Malek,Bohemian Rhapsody as Freddie Mercury
+91,2019-02-24,actress,Olivia Colman,The Favourite,Olivia Colman,The Favourite as Queen Anne
+91,2019-02-24,supp_actor,Mahershala Ali,Green Book,Mahershala Ali,Green Book as Don Shirley
+91,2019-02-24,supp_actress,Regina King,If Beale Street Could Talk,Regina King,If Beale Street Could Talk as Sharon Rivers
+91,2019-02-24,animated,Spider-Man: Into the Spider-Verse,Spider-Man: Into the Spider-Verse,,"Bob Persichetti, Peter Ramsey, Rodney Rothman, Phil Lord and Christopher Miller"
+91,2019-02-24,effects,First Man,First Man,,"Paul Lambert, Ian Hunter, Tristan Myles and J. D. Schwalm"
+91,2019-02-24,most,Bohemian Rhapsody,Bohemian Rhapsody,,4
+92,2020-02-09,picture,Parasite,Parasite,,"Kwak Sin Ae and Bong Joon Ho, producers"
+92,2020-02-09,director,Bong Joon Ho,Parasite,Bong Joon Ho,Parasite
+92,2020-02-09,actor,Joaquin Phoenix,Joker,Joaquin Phoenix,Joker as Arthur Fleck / Joker
+92,2020-02-09,actress,Renée Zellweger,Judy,Renée Zellweger,Judy as Judy Garland
+92,2020-02-09,supp_actor,Brad Pitt,Once Upon a Time in Hollywood,Brad Pitt,Once Upon a Time in Hollywood as Cliff Booth
+92,2020-02-09,supp_actress,Laura Dern,Marriage Story,Laura Dern,Marriage Story as Nora Fanshaw
+92,2020-02-09,animated,Toy Story 4,Toy Story 4,,"Josh Cooley, Mark Nielsen and Jonas Rivera"
+92,2020-02-09,effects,1917,1917,,"Guillaume Rocheron, Greg Butler and Dominic Tuohy"
+92,2020-02-09,most,Parasite,Parasite,,4
+93,2021-04-25,picture,Nomadland,Nomadland,,"Frances McDormand, Peter Spears, Mollye Asher, Dan Janvey and Chloé Zhao, producers"
+93,2021-04-25,director,Chloé Zhao,Nomadland,Chloé Zhao,Nomadland
+93,2021-04-25,actor,Anthony Hopkins,The Father,Anthony Hopkins,The Father as Anthony
+93,2021-04-25,actress,Frances McDormand,Nomadland,Frances McDormand,Nomadland as Fern
+93,2021-04-25,supp_actor,Daniel Kaluuya,Judas and the Black Messiah,Daniel Kaluuya,Judas and the Black Messiah as Fred Hampton
+93,2021-04-25,supp_actress,Yuh-jung Youn,Minari,Yuh-jung Youn,Minari as Soon-ja
+93,2021-04-25,animated,Soul,Soul,,Pete Docter and Dana Murray
+93,2021-04-25,effects,Tenet,Tenet,,"Andrew Jackson, David Lee, Andrew Lockley and Scott Fisher"
+93,2021-04-25,most,Nomadland,Nomadland,,3
+94,2022-03-27,picture,CODA,CODA,,"Philippe Rousselet, Fabrice Gianfermi and Patrick Wachsberger, producers"
+94,2022-03-27,director,Jane Campion,The Power of the Dog,Jane Campion,The Power of the Dog
+94,2022-03-27,actor,Will Smith,King Richard,Will Smith,King Richard as Richard Williams
+94,2022-03-27,actress,Jessica Chastain,The Eyes of Tammy Faye,Jessica Chastain,The Eyes of Tammy Faye as Tammy Faye Bakker
+94,2022-03-27,supp_actor,Troy Kotsur,CODA,Troy Kotsur,CODA as Frank Rossi
+94,2022-03-27,supp_actress,Ariana DeBose,West Side Story,Ariana DeBose,West Side Story as Anita
+94,2022-03-27,animated,Encanto,Encanto,,"Jared Bush, Byron Howard, Yvett Merino and Clark Spencer"
+94,2022-03-27,effects,Dune,Dune,,"Paul Lambert, Tristan Myles, Brian Connor and Gerd Nefzer"
+94,2022-03-27,most,Dune,Dune,,6
+95,2023-03-12,picture,Everything Everywhere All at Once,Everything Everywhere All at Once,,"Daniel Kwan, Daniel Scheinert, and Jonathan Wang, producers"
+95,2023-03-12,director,Daniel Kwan and Daniel Scheinert,Everything Everywhere All at Once,Daniel Kwan and Daniel Scheinert,Everything Everywhere All at Once
+95,2023-03-12,actor,Brendan Fraser,The Whale,Brendan Fraser,The Whale as Charlie
+95,2023-03-12,actress,Michelle Yeoh,Everything Everywhere All at Once,Michelle Yeoh,Everything Everywhere All at Once as Evelyn Quan Wang
+95,2023-03-12,supp_actor,Ke Huy Quan,Everything Everywhere All at Once,Ke Huy Quan,Everything Everywhere All at Once as Waymond Wang
+95,2023-03-12,supp_actress,Jamie Lee Curtis,Everything Everywhere All at Once,Jamie Lee Curtis,Everything Everywhere All at Once as Deirdre Beaubeirdre
+95,2023-03-12,animated,Guillermo del Toro's Pinocchio,Guillermo del Toro's Pinocchio,,"Guillermo del Toro, Mark Gustafson, Gary Ungar, and Alex Bulkley"
+95,2023-03-12,effects,Avatar: The Way of Water,Avatar: The Way of Water,,"Joe Letteri, Richard Baneham, Eric Saindon, and Daniel Barrett"
+95,2023-03-12,most,Everything Everywhere All at Once,Everything Everywhere All at Once,,7
+96,2024-03-10,picture,Oppenheimer,Oppenheimer,,"Emma Thomas, Charles Roven, and Christopher Nolan, producers"
+96,2024-03-10,director,Christopher Nolan,Oppenheimer,Christopher Nolan,Oppenheimer
+96,2024-03-10,actor,Cillian Murphy,Oppenheimer,Cillian Murphy,Oppenheimer as J. Robert Oppenheimer
+96,2024-03-10,actress,Emma Stone,Poor Things,Emma Stone,Poor Things as Bella Baxter
+96,2024-03-10,supp_actor,Robert Downey Jr.,Oppenheimer,Robert Downey Jr.,Oppenheimer as Lewis Strauss
+96,2024-03-10,supp_actress,Da'Vine Joy Randolph,The Holdovers,Da'Vine Joy Randolph,The Holdovers as Mary Lamb
+96,2024-03-10,animated,The Boy and the Heron,The Boy and the Heron,,Hayao Miyazaki and Toshio Suzuki
+96,2024-03-10,effects,Godzilla Minus One,Godzilla Minus One,,"Takashi Yamazaki, Kiyoko Shibuya, Masaki Takahashi, and Tatsuji Nojima"
+96,2024-03-10,most,Oppenheimer,Oppenheimer,,7
+97,2025-03-02,picture,Anora,Anora,,"Alex Coco, Samantha Quan, and Sean Baker, producers"
+97,2025-03-02,director,Sean Baker,Anora,Sean Baker,Anora
+97,2025-03-02,actor,Adrien Brody,The Brutalist,Adrien Brody,The Brutalist as László Tóth
+97,2025-03-02,actress,Mikey Madison,Anora,Mikey Madison,"Anora as Anora ""Ani"" Mikheeva"
+97,2025-03-02,supp_actor,Kieran Culkin,A Real Pain,Kieran Culkin,A Real Pain as Benji Kaplan
+97,2025-03-02,supp_actress,Zoe Saldaña,Emilia Pérez,Zoe Saldaña,Emilia Pérez as Rita Mora Castro
+97,2025-03-02,animated,Flow,Flow,,"Gints Zilbalodis, Matīss Kaža, Ron Dyens, and Gregory Zalcman"
+97,2025-03-02,effects,Dune: Part Two,Dune: Part Two,,"Paul Lambert, Stephen James, Rhys Salcombe, and Gerd Nefzer"
+97,2025-03-02,most,Anora,Anora,,5
+98,2026-03-15,picture,One Battle After Another,One Battle After Another,,"Adam Somner (posth.), Sara Murphy, and Paul Thomas Anderson, producers"
+98,2026-03-15,director,Paul Thomas Anderson,One Battle After Another,Paul Thomas Anderson,One Battle After Another
+98,2026-03-15,actor,Michael B. Jordan,Sinners,Michael B. Jordan,"Sinners as Elijah ""Smoke"" Moore / Elias ""Stack"" Moore"
+98,2026-03-15,actress,Jessie Buckley,Hamnet,Jessie Buckley,Hamnet as Agnes Shakespeare
+98,2026-03-15,supp_actor,Sean Penn,One Battle After Another,Sean Penn,One Battle After Another as Col. Steven J. Lockjaw
+98,2026-03-15,supp_actress,Amy Madigan,Weapons,Amy Madigan,Weapons as Aunt Gladys
+98,2026-03-15,animated,KPop Demon Hunters,KPop Demon Hunters,,"Maggie Kang, Chris Appelhans, and Michelle L.M. Wong"
+98,2026-03-15,effects,Avatar: Fire and Ash,Avatar: Fire and Ash,,"Joe Letteri, Richard Baneham, Eric Saindon, and Daniel Barrett"
+98,2026-03-15,most,One Battle After Another,One Battle After Another,,6

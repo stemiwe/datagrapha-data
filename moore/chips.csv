@@ -1,0 +1,416 @@
+name,count,year,designer,kind,process
+"Intel 4004 (4-bit, 16-pin)",2250,1971,Intel,CPU,"10,000 nm"
+"TMX 1795 (8-bit, 24-pin)",3078,1971,TI,CPU,?
+"Intel 8008 (8-bit, 18-pin)",3500,1972,Intel,CPU,"10,000 nm"
+"NEC μCOM-4 (4-bit, 42-pin)",2500,1973,NEC,CPU,"7,500 nm"
+Toshiba TLCS-12 (12-bit),11000,1973,Toshiba,CPU,"6,000 nm"
+"Intel 4040 (4-bit, 16-pin)",3000,1974,Intel,CPU,"10,000 nm"
+"Motorola 6800 (8-bit, 40-pin)",4100,1974,Motorola,CPU,"6,000 nm"
+"HP Nanoprocessor (8-bit, 40-pin)",4639,1974,HP,CPU,?
+"Intel 8080 (8-bit, 40-pin)",6000,1974,Intel,CPU,"6,000 nm"
+"TMS 1000 (4-bit, 28-pin)",8000,1974,TI,CPU,"8,000 nm"
+"Intersil IM6100 (12-bit, 40-pin; clone of PDP-8)",4000,1975,Intersil,CPU,?
+"MOS Technology 6502 (8-bit, 40-pin)",4528,1975,MOS Technology,CPU,"8,000 nm"
+"RCA 1802 (8-bit, 40-pin)",5000,1976,RCA,CPU,"5,000 nm"
+"Intel 8085 (8-bit, 40-pin)",6500,1976,Intel,CPU,"3,000 nm"
+TMS9900 (16-bit),8000,1976,TI,CPU,"6,000 nm"
+"Zilog Z80 (8-bit, 4-bit ALU, 40-pin)",8500,1976,Zilog,CPU,"4,000 nm"
+Bellmac-8 (8-bit),7000,1977,Bell Labs,CPU,"5,000 nm"
+"Motorola 6809 (8-bit with some 16-bit features, 40-pin)",9000,1978,Motorola,CPU,"5,000 nm"
+"Intel 8086 (16-bit, 40-pin)",29000,1978,Intel,CPU,"3,000 nm"
+Zilog Z8000 (16-bit),17500,1979,Zilog,CPU,"5,000-6,000 nm (design rules)"
+"Intel 8088 (16-bit, 8-bit data bus)",29000,1979,Intel,CPU,"3,000 nm"
+"Motorola 68000 (16/32-bit, 32-bit registers, 16-bit ALU)",68000,1979,Motorola,CPU,"3,500 nm"
+"Intel 8051 (8-bit, 40-pin)",50000,1980,Intel,CPU,?
+WDC 65C02,11500,1981,WDC,CPU,"3,000 nm"
+ROMP (32-bit),45000,1981,IBM,CPU,"2,000 nm"
+μPD7220 GDC,40000,1982,NEC,GPU,"5,000 nm"
+"Intel 80186 (16-bit, 68-pin)",55000,1982,Intel,CPU,"3,000 nm"
+"Intel 80286 (16-bit, 68-pin)",134000,1982,Intel,CPU,"1,500 nm"
+WDC 65C816 (8/16-bit),22000,1983,WDC,CPU,"3,000 nm"
+ARTC HD63484,60000,1984,Hitachi,GPU,?
+NEC V20,63000,1984,NEC,CPU,?
+Motorola 68020 (32-bit; 114 pins used),190000,1984,Motorola,CPU,"2,000 nm"
+Novix NC4016 (16-bit),16000,1985,Harris,CPU,"3,000 nm"
+CBM Agnus,21000,1985,Commodore,GPU,"5,000 nm"
+ARM 1 (32-bit; no cache),25000,1985,ARM,CPU,"3,000 nm"
+"Intel 80386 (32-bit, 132-pin; no cache)",275000,1985,Intel,CPU,"1,500 nm"
+"ARM 2 (32-bit, 84-pin; no cache)",27000,1986,ARM,CPU,"2,000 nm"
+Z80000 (32-bit; very small cache),91000,1986,Zilog,CPU,?
+SPARC MB86900 (32-bit; no cache),110000,1986,Fujitsu,CPU,"1,200 nm"
+NEC V60 (32-bit; no cache),375000,1986,NEC,CPU,"1,500 nm"
+"Motorola 68030 (32-bit, very small caches)",273000,1987,Motorola,CPU,800 nm
+NEC V70 (32-bit; no cache),385000,1987,NEC,CPU,"1,500 nm"
+TI Explorer's 32-bit Lisp machine chip,553000,1987,TI,CPU,"2,000 nm"
+Hitachi Gmicro/200,730000,1987,Hitachi,CPU,"1,000 nm"
+YM7101 VDP,100000,1988,Yamaha,GPU,?
+DEC WRL MultiTitan,180000,1988,DEC,CPU,"1,500 nm"
+"Intel i960 (32-bit, 33-bit memory subsystem, no cache)",250000,1988,Intel,CPU,"1,500 nm"
+"ARM 3 (32-bit, 4 KB cache)",310000,1989,ARM,CPU,"1,500 nm"
+"Intel i960CA (32-bit, cache)",600000,1989,Intel,CPU,800 nm
+"Intel i860 (32/64-bit, 128-bit SIMD, cache, VLIW)",1000000,1989,Intel,CPU,?
+"Intel 80486 (32-bit, 8 KB cache)",1180235,1989,Intel,CPU,"1,000 nm"
+"Motorola 68040 (32-bit, 8 KB caches)",1200000,1990,Motorola,CPU,650 nm
+"ARM 6 (32-bit, no cache for this 60 variant)",35000,1991,ARM,CPU,800 nm
+"R4000 (64-bit, 16 KB of caches)",1350000,1991,MIPS,CPU,"1,000 nm"
+"Hitachi SH-1 (32-bit, no cache)",600000,1992,Hitachi,CPU,800 nm
+"Intel i960CF (32-bit, cache)",900000,1992,Intel,CPU,?
+"Alpha 21064 (64-bit, 290-pin; 16 KB of caches)",1680000,1992,DEC,CPU,750 nm
+Tom & Jerry,750000,1993,Flare,GPU,?
+"Hitachi HARP-1 (32-bit, cache)",2800000,1993,Hitachi,CPU,500 nm
+"Pentium (32-bit, 16 KB of caches)",3100000,1993,Intel,CPU,800 nm
+"MuP21 (21-bit, 40-pin; includes video)",7000,1994,Offete,CPU,"1,200 nm"
+ARM700 (32-bit; 8 KB cache),578977,1994,ARM,CPU,700 nm
+VDP1,1000000,1994,Sega,GPU,500 nm
+Sony GPU,1000000,1994,Toshiba,GPU,500 nm
+"PowerPC 603 (32-bit, 16 KB of caches)",1600000,1994,IBM,CPU,500 nm
+"Motorola 68060 (32-bit, 16 KB of caches)",2500000,1994,Motorola,CPU,600 nm
+"PowerPC 601 (32-bit, 32 KB of caches)",2800000,1994,IBM,CPU,600 nm
+NV1,1000000,1995,Nvidia,GPU,500 nm
+"SA-110 (32-bit, 32 KB of caches)",2500000,1995,DEC,CPU,350 nm
+"PowerPC 603e (32-bit, 32 KB of caches)",2600000,1995,IBM,CPU,500 nm
+"PA-8000 64-bit, no cache",3800000,1995,HP,CPU,500 nm
+"Pentium Pro (32-bit, 16 KB of caches; L2 cache on-package, but on separate die)",5500000,1995,Intel,CPU,500 nm
+"Alpha 21164 EV5 (64-bit, 112 kB cache)",9300000,1995,DEC,CPU,500 nm
+Voodoo Graphics,1000000,1996,3dfx,GPU,500 nm
+PowerVR,1200000,1996,Imagination,GPU,350 nm
+Reality Coprocessor,2600000,1996,SGI,GPU,350 nm
+"AMD K5 (32-bit, caches)",4300000,1996,AMD,CPU,500 nm
+"Alpha 21164A EV56 (64-bit, 112 kB cache)",9660000,1996,DEC,CPU,350 nm
+F21 (21-bit; includes e.g. video),15000,1997,Offete,CPU,?
+"AVR (8-bit, 40-pin; w/memory)",140000,1997,Atmel,CPU,?
+Voodoo Rush,1000000,1997,3dfx,GPU,500 nm
+NV3,3500000,1997,Nvidia,GPU,350 nm
+"Pentium II Klamath (32-bit, 64-bit SIMD, caches)",7500000,1997,Intel,CPU,350 nm
+"AMD K6 (32-bit, caches)",8800000,1997,AMD,CPU,350 nm
+"Hitachi SH-4 (32-bit, caches)",3200000,1998,Hitachi,CPU,250 nm
+i740,3500000,1998,Intel,GPU,350 nm
+Voodoo 2,4000000,1998,3dfx,GPU,350 nm
+Voodoo Rush,4000000,1998,3dfx,GPU,350 nm
+"Alpha 21164PC PCA57 (64-bit, 48 kB cache)",5700000,1998,Samsung,CPU,280 nm
+NV4,7000000,1998,Nvidia,GPU,350 nm
+"Pentium II Deschutes (32-bit, large cache)",7500000,1998,Intel,CPU,250 nm
+PowerVR2 CLX2,10000000,1998,Imagination,GPU,250 nm
+Alpha 21264 EV6 (64-bit),15200000,1998,DEC,CPU,350 nm
+"ARM 9TDMI (32-bit, no cache)",111000,1999,ARM,CPU,350 nm
+PowerVR2 PMX1,6000000,1999,Imagination,GPU,250 nm
+Rage 128,8000000,1999,ATI,GPU,250 nm
+Voodoo 3,8100000,1999,3dfx,GPU,250 nm
+"Pentium III Katmai (32-bit, 128-bit SIMD, caches)",9500000,1999,Intel,CPU,250 nm
+"Emotion Engine (64-bit, 128-bit SIMD, cache)",10500000,1999,Sony,CPU,250 nm
+NV5,15000000,1999,Nvidia,GPU,250 nm
+NV10,17000000,1999,Nvidia,GPU,220 nm
+"AMD K6-III (32-bit, caches)",21300000,1999,AMD,CPU,250 nm
+"AMD K7 (32-bit, caches)",22000000,1999,AMD,CPU,250 nm
+"Pentium II Mobile Dixon (32-bit, caches)",27400000,1999,Intel,CPU,180 nm
+Graphics Synthesizer,43000000,1999,Sony,GPU,180 nm
+Voodoo 4,14000000,2000,3dfx,GPU,220 nm
+NV11,20000000,2000,Nvidia,GPU,180 nm
+"Gekko (32-bit, large cache)",21000000,2000,IBM,CPU,180 nm
+"Pentium III Coppermine (32-bit, large cache)",21000000,2000,Intel,CPU,180 nm
+NV15,25000000,2000,Nvidia,GPU,180 nm
+Voodoo 5,28000000,2000,3dfx,GPU,220 nm
+R100,30000000,2000,ATI,GPU,180 nm
+"Pentium 4 Willamette (32-bit, large cache)",42000000,2000,Intel,CPU,180 nm
+Flipper,51000000,2000,ArtX,GPU,180 nm
+PowerVR3 KYRO,14000000,2001,Imagination,GPU,250 nm
+PowerVR3 KYRO II,15000000,2001,Imagination,GPU,180 nm
+"Pentium III Tualatin (32-bit, large cache)",45000000,2001,Intel,CPU,130 nm
+NV20,57000000,2001,Nvidia,GPU,150 nm
+NV2A,60000000,2001,Nvidia,GPU,150 nm
+R200,60000000,2001,ATI,GPU,150 nm
+"SPARC64 V (64-bit, large cache)",191000000,2001,Fujitsu,CPU,130 nm
+NV17/18,29000000,2002,Nvidia,GPU,150 nm
+NV28,36000000,2002,Nvidia,GPU,150 nm
+"Pentium 4 Northwood (32-bit, large cache)",55000000,2002,Intel,CPU,130 nm
+NV25,63000000,2002,Nvidia,GPU,150 nm
+R300,107000000,2002,ATI,GPU,150 nm
+"Itanium 2 McKinley (64-bit, large cache)",220000000,2002,Intel,CPU,180 nm
+NV34,45000000,2003,Nvidia,GPU,150 nm
+PlayStation 2 single chip (CPU + GPU),53500000,2003,Sony,CPU,90 nm 130 nm
+"AMD K7 Barton (32-bit, large cache)",54300000,2003,AMD,CPU,130 nm
+Pentium M Banias (32-bit),77000000,2003,Intel,CPU,130 nm
+NV31,80000000,2003,Nvidia,GPU,130 nm
+NV36,82000000,2003,Nvidia,GPU,130 nm
+"AMD K8 (64-bit, large cache)",105900000,2003,AMD,CPU,130 nm
+R360,117000000,2003,ATI,GPU,150 nm
+NV30,125000000,2003,Nvidia,GPU,130 nm
+NV35/38,135000000,2003,Nvidia,GPU,130 nm
+"Alpha 21364 (64-bit, 946-pin, SIMD, very large caches)",152000000,2003,DEC,CPU,180 nm
+Itanium 2 Madison 6M (64-bit),410000000,2003,Intel,CPU,130 nm
+NV34b,45000000,2004,Nvidia,GPU,140 nm
+NV44,75000000,2004,Nvidia,GPU,130 nm
+"Pentium 4 Prescott (32-bit, large cache)",112000000,2004,Intel,CPU,90 nm
+Pentium M Dothan (32-bit),144000000,2004,Intel,CPU,90 nm
+R480,160000000,2004,ATI,GPU,130 nm
+NV40,222000000,2004,Nvidia,GPU,130 nm
+"SPARC64 V+ (64-bit, large cache)",400000000,2004,Fujitsu,CPU,90 nm
+Itanium 2 (64-bit;9 MB cache),592000000,2004,Intel,CPU,130 nm
+RV515,107000000,2005,ATI,GPU,90 nm
+NV43,146000000,2005,Nvidia,GPU,110 nm
+RV530,157000000,2005,ATI,GPU,90 nm
+"Xenon (64-bit, 128-bit SIMD, large cache)",165000000,2005,IBM,CPU,90 nm
+"Pentium 4 Prescott-2M (32-bit, large cache)",169000000,2005,Intel,CPU,90 nm
+NV42,198000000,2005,Nvidia,GPU,110 nm
+NV41,222000000,2005,Nvidia,GPU,110 nm
+"Pentium D Smithfield (64-bit, large cache)",228000000,2005,Intel,CPU,90 nm
+Xenos,232000000,2005,ATI,GPU,90 nm
+"Cell (32-bit, cache)",250000000,2005,IBM,CPU,90 nm
+RSX Reality Synthesizer,300000000,2005,Nvidia,GPU,90 nm
+G70,303000000,2005,Nvidia,GPU,110 nm
+R520,321000000,2005,ATI,GPU,90 nm
+G72,112000000,2006,Nvidia,GPU,90 nm
+G73,177000000,2006,Nvidia,GPU,90 nm
+"Pentium 4 Cedar Mill (32-bit, large cache)",184000000,2006,Intel,CPU,65 nm
+G71,278000000,2006,Nvidia,GPU,90 nm
+"Core 2 Duo Conroe (dual-core 64-bit, large caches)",291000000,2006,Intel,CPU,65 nm
+RV560,330000000,2006,ATI,GPU,80 nm
+"Pentium D Presler (64-bit, large cache)",362000000,2006,Intel,CPU,65 nm
+R580,384000000,2006,ATI,GPU,90 nm
+G80,681000000,2006,Nvidia,GPU,90 nm
+"Dual-core Itanium 2 (64-bit, SIMD, large caches)",1700000000,2006,Intel,CPU,90 nm
+"ARM Cortex-A9 (32-bit, (optional) SIMD, caches)",26000000,2007,ARM,CPU,45 nm
+"Core 2 Duo Allendale (dual-core 64-bit, SIMD, large caches)",169000000,2007,Intel,CPU,65 nm
+RV610,180000000,2007,ATI,GPU,65 nm
+G86 Tesla,210000000,2007,Nvidia,GPU,80 nm
+Uniphier,250000000,2007,Panasonic,CPU,45 nm
+G84 Tesla,289000000,2007,Nvidia,GPU,80 nm
+RV630,390000000,2007,ATI,GPU,65 nm
+"Core 2 Duo Wolfdale (dual-core 64-bit, SIMD, caches)",411000000,2007,Intel,CPU,45 nm
+"AMD K10 quad-core 2M L3 (64-bit, large caches)",463000000,2007,AMD,CPU,65 nm
+"SPARC64 VI (64-bit, SIMD, large caches)",540000000,2007,Fujitsu,CPU,90 nm
+R600,700000000,2007,ATI,GPU,80 nm
+G92,754000000,2007,Nvidia,GPU,65 nm
+"POWER6 (64-bit, large caches)",789000000,2007,IBM,CPU,65 nm
+"Atom (32-bit, large cache)",47000000,2008,Intel,CPU,45 nm
+RV620,181000000,2008,ATI,GPU,55 nm
+G98 Tesla,210000000,2008,Nvidia,GPU,65 nm
+"Core 2 Duo Wolfdale 3M (dual-core 64-bit, SIMD, large caches)",230000000,2008,Intel,CPU,45 nm
+RV710,242000000,2008,ATI,GPU,55 nm
+G96 Tesla,314000000,2008,Nvidia,GPU,65 nm
+G96b Tesla,314000000,2008,Nvidia,GPU,55 nm
+RV635,378000000,2008,ATI,GPU,55 nm
+G94 Tesla,505000000,2008,Nvidia,GPU,65 nm
+G94b Tesla,505000000,2008,Nvidia,GPU,55 nm
+RV730,514000000,2008,ATI,GPU,55 nm
+"SPARC64 VII (64-bit, SIMD, large caches)",600000000,2008,Fujitsu,CPU,65 nm
+RV670,666000000,2008,ATI,GPU,55 nm
+"Core i7 (quad-core 64-bit, SIMD, large caches)",731000000,2008,Intel,CPU,45 nm
+G92b Tesla,754000000,2008,Nvidia,GPU,55 nm
+"AMD K10 quad-core 6M L3 (64-bit, SIMD, large caches)",758000000,2008,AMD,CPU,45 nm
+RV770,956000000,2008,ATI,GPU,55 nm
+RV790,959000000,2008,ATI,GPU,55 nm
+GT200,1400000000,2008,Nvidia,GPU,65 nm
+GT200b Tesla,1400000000,2008,Nvidia,GPU,55 nm
+"Six-core Xeon 7400 (64-bit, SIMD, large caches)",1900000000,2008,Intel,CPU,45 nm
+GT218 Tesla,260000000,2009,Nvidia,GPU,40 nm
+GT216 Tesla,486000000,2009,Nvidia,GPU,40 nm
+GT215 Tesla,727000000,2009,Nvidia,GPU,40 nm
+"SPARC64 VIIIfx (64-bit, SIMD, large caches)",760000000,2009,Fujitsu,CPU,45 nm
+RV740,826000000,2009,ATI,GPU,40 nm
+"Six-core Opteron 2400 (64-bit, SIMD, large caches)",904000000,2009,AMD,CPU,45 nm
+Juniper RV840,1040000000,2009,ATI,GPU,40 nm
+Cypress RV870,2154000000,2009,ATI,GPU,40 nm
+"Atom (Pineview) 64-bit, 1-core, 512 kB L2 cache",123000000,2010,Intel,CPU,45 nm
+"Atom (Pineview) 64-bit, 2-core, 1 MB L2 cache",176000000,2010,Intel,CPU,45 nm
+Cedar RV810,292000000,2010,AMD,GPU,40 nm
+Redwood RV830,627000000,2010,AMD,GPU,40 nm
+"SPARC T3 (16-core 64-bit, SIMD, large caches)",1000000000,2010,Oracle,CPU,40 nm
+Six-core Core i7 (Gulftown),1170000000,2010,Intel,CPU,32 nm
+GF106 Fermi,1170000000,2010,Nvidia,GPU,40 nm
+"POWER7 32M L3 (8-core 64-bit, SIMD, large caches)",1200000000,2010,IBM,CPU,45 nm
+"Quad-core z196 (64-bit, very large caches)",1400000000,2010,IBM,CPU,45 nm
+Barts RV940,1700000000,2010,AMD,GPU,40 nm
+"Quad-core Itanium Tukwila (64-bit, SIMD, large caches)",2000000000,2010,Intel,CPU,65 nm
+"Xeon Nehalem-EX (8-core 64-bit, SIMD, large caches)",2300000000,2010,Intel,CPU,45 nm
+Cayman RV970,2640000000,2010,AMD,GPU,40 nm
+GF110 Fermi,3000000000,2010,Nvidia,GPU,40 nm
+GF100 Fermi,3200000000,2010,Nvidia,GPU,40 nm
+GF119 Fermi,292000000,2011,Nvidia,GPU,40 nm
+Caicos RV910,370000000,2011,AMD,GPU,40 nm
+GF108 Fermi,585000000,2011,Nvidia,GPU,40 nm
+Turks RV930,716000000,2011,AMD,GPU,40 nm
+"Quad-core + GPU Core i7 (64-bit, SIMD, large caches)",1160000000,2011,Intel,CPU,32 nm
+"SPARC64 IXfx (64-bit, SIMD, large caches)",1870000000,2011,Fujitsu,CPU,40 nm
+GF104 Fermi,1950000000,2011,Nvidia,GPU,40 nm
+"Six-core Core i7/8-core Xeon E5  (Sandy Bridge-E/EP) (64-bit, SIMD, large caches)",2270000000,2011,Intel,CPU,32 nm
+"Xeon Westmere-EX (10-core 64-bit, SIMD, large caches)",2600000000,2011,Intel,CPU,32 nm
+Tahiti GCN1,4312711873,2011,AMD,GPU,28 nm
+"Atom ""Medfield"" (64-bit)",432000000,2012,Intel,CPU,32 nm
+"AMD Bulldozer (8-core 64-bit, SIMD, caches)",1200000000,2012,AMD,CPU,32 nm
+GK107 Kepler,1270000000,2012,Nvidia,GPU,28 nm
+"Quad-core + GPU AMD Trinity (64-bit, SIMD, caches)",1303000000,2012,AMD,CPU,32 nm
+"Quad-core + GPU Core i7 Ivy Bridge (64-bit, SIMD, caches)",1400000000,2012,Intel,CPU,22 nm
+Cape Verde GCN1,1500000000,2012,AMD,GPU,28 nm
+"POWER7+ (8-core 64-bit, SIMD, 80 MB L3 cache)",2100000000,2012,IBM,CPU,32 nm
+GK106 Kepler,2540000000,2012,Nvidia,GPU,28 nm
+"Six-core zEC12 (64-bit, SIMD, large caches)",2750000000,2012,IBM,CPU,32 nm
+Pitcairn GCN1,2800000000,2012,AMD,GPU,28 nm
+"SPARC64 X (64-bit, SIMD, caches)",2990000000,2012,Fujitsu,CPU,28 nm
+"Itanium Poulson (8-core 64-bit, SIMD, caches)",3100000000,2012,Intel,CPU,32 nm
+GK104 Kepler,3540000000,2012,Nvidia,GPU,28 nm
+"Xeon Phi (61-core 32-bit, 512-bit SIMD, caches)",5000000000,2012,Intel,CPU,22 nm
+GK110 Kepler,7080000000,2012,Nvidia,GPU,28 nm
+"Apple A7 (dual-core 64/32-bit ARM64, ""mobile SoC"", SIMD, caches)",1000000000,2013,Apple,CPU,28 nm
+GK208 Kepler,1020000000,2013,Nvidia,GPU,28 nm
+Oland GCN1,1040000000,2013,AMD,GPU,28 nm
+"Six-core Core i7 Ivy Bridge E (64-bit, SIMD, caches)",1860000000,2013,Intel,CPU,22 nm
+Bonaire GCN2,2080000000,2013,AMD,GPU,28 nm
+"POWER8 (12-core 64-bit, SIMD, caches)",4200000000,2013,IBM,CPU,22 nm
+Durango (Xbox One),4800000000,2013,AMD,GPU,28 nm
+"Xbox One main SoC (64-bit, SIMD, caches)",5000000000,2013,AMD,CPU,28 nm
+Hawaii GCN2,6300000000,2013,AMD,GPU,28 nm
+"Quad-core + GPU Core i7 Haswell (64-bit, SIMD, caches)",1400000000,2014,Intel,CPU,22 nm
+GM107 Maxwell,1870000000,2014,Nvidia,GPU,28 nm
+"Apple A8 (dual-core 64/32-bit ARM64 ""mobile SoC"", SIMD, caches)",2000000000,2014,Apple,CPU,20 nm
+"Core i7 Haswell-E (8-core 64-bit, SIMD, caches)",2600000000,2014,Intel,CPU,22 nm
+GM206 Maxwell,2940000000,2014,Nvidia,GPU,28 nm
+"Apple A8X (tri-core 64/32-bit ARM64 ""mobile SoC"", SIMD, caches)",3000000000,2014,Apple,CPU,20 nm
+"Xeon Ivy Bridge-EX (15-core 64-bit, SIMD, caches)",4310000000,2014,Intel,CPU,22 nm
+Tonga GCN3,5000000000,2014,AMD,GPU,28 nm
+GM204 Maxwell,5200000000,2014,Nvidia,GPU,28 nm
+"Xeon Haswell-E5 (18-core 64-bit, SIMD, caches)",5560000000,2014,Intel,CPU,22 nm
+"Quad-core + GPU GT2 Core i7 Skylake K (64-bit, SIMD, caches)",1750000000,2015,Intel,CPU,14 nm
+"Dual-core + GPU Iris Core i7 Broadwell-U (64-bit, SIMD, caches)",1900000000,2015,Intel,CPU,14 nm
+"Apple A9 (dual-core 64/32-bit ARM64 ""mobile SoC"", SIMD, caches)",2000000000,2015,Apple,CPU,14 nm (Samsung)
+"Apple A9 (dual-core 64/32-bit ARM64 ""mobile SoC"", SIMD, caches)",2000000000,2015,Apple,CPU,16 nm (TSMC)
+"Apple A9X (dual core 64/32-bit ARM64 ""mobile SoC"", SIMD, caches)",3000000000,2015,Apple,CPU,16 nm
+"IBM z13 (64-bit, caches)",3990000000,2015,IBM,CPU,22 nm
+IBM z13 Storage Controller,7100000000,2015,IBM,CPU,22 nm
+GM200 Maxwell,8000000000,2015,Nvidia,GPU,28 nm
+Fiji GCN3,8900000000,2015,AMD,GPU,28 nm
+"SPARC M7 (32-core 64-bit, SIMD, caches)",10000000000,2015,Oracle,CPU,20 nm
+"Qualcomm Snapdragon 835 (octa-core 64/32-bit ARM64 ""mobile SoC"", SIMD, caches)",3000000000,2016,Qualcomm,CPU,10 nm
+Baffin/Polaris 11 GCN4,3000000000,2016,AMD,GPU,14 nm
+"Core i7 Broadwell-E (10-core 64-bit, SIMD, caches)",3200000000,2016,Intel,CPU,14 nm
+"Apple A10 Fusion (quad-core 64/32-bit ARM64 ""mobile SoC"", SIMD, caches)",3300000000,2016,Apple,CPU,16 nm
+GP107 Pascal,3300000000,2016,Nvidia,GPU,14 nm
+"HiSilicon Kirin 960 (octa-core 64/32-bit ARM64 ""mobile SoC"", SIMD, caches)",4000000000,2016,Huawei,CPU,16 nm
+GP106 Pascal,4400000000,2016,Nvidia,GPU,16 nm
+Durango 2 (Xbox One S),5000000000,2016,AMD,GPU,16 nm
+Neo (PlayStation 4 Pro),5700000000,2016,AMD,GPU,16 nm
+Ellesmere/Polaris 10 GCN4,5700000000,2016,AMD,GPU,14 nm
+"Xeon Broadwell-E5 (22-core 64-bit, SIMD, caches)",7200000000,2016,Intel,CPU,14 nm
+GP104 Pascal,7200000000,2016,Nvidia,GPU,16 nm
+"Xeon Phi (72-core 64-bit, 512-bit SIMD, caches)",8000000000,2016,Intel,CPU,14 nm
+GP102 Pascal,11800000000,2016,Nvidia,GPU,16 nm
+GP100 Pascal,15300000000,2016,Nvidia,GPU,16 nm
+"Freedom U500 Base Platform Chip (E51, 4×U54) RISC-V (64-bit, caches)",250000000,2017,SiFive,CPU,28 nm
+"AMD Zen CCX (core complex unit: 4 cores, 8 MB L3 cache)",1400000000,2017,AMD,CPU,14 nm (GF 14LPP)
+GP108 Pascal,1850000000,2017,Nvidia,GPU,14 nm
+Lexa/Polaris 12 GCN4,2200000000,2017,AMD,GPU,14 nm
+"Apple A11 Bionic (hexa-core 64/32-bit ARM64 ""mobile SoC"", SIMD, caches)",4300000000,2017,Apple,CPU,10 nm
+"Apple A10X Fusion (hexa-core 64/32-bit ARM64 ""mobile SoC"", SIMD, caches)",4300000000,2017,Apple,CPU,10 nm
+"AMD Zeppelin SoC Ryzen (64-bit, SIMD, caches)",4800000000,2017,AMD,CPU,14 nm
+"AMD Ryzen 5 1600 Ryzen (64-bit, SIMD, caches)",4800000000,2017,AMD,CPU,14 nm
+"Qualcomm Snapdragon 845 (octa-core 64/32-bit ARM64 ""mobile SoC"", SIMD, caches)",5300000000,2017,Qualcomm,CPU,10 nm
+"Qualcomm Snapdragon 850 (octa-core 64/32-bit ARM64 ""mobile SoC"", SIMD, caches)",5300000000,2017,Qualcomm,CPU,10 nm
+"SPARC64 XII (12-core 64-bit, SIMD, caches)",5450000000,2017,Fujitsu,CPU,20 nm
+"HiSilicon Kirin 970 (octa-core 64/32-bit ARM64 ""mobile SoC"", SIMD, caches)",5500000000,2017,Huawei,CPU,10 nm
+"IBM z14 (64-bit, SIMD, caches)",6100000000,2017,IBM,CPU,14 nm
+Scorpio (Xbox One X),6600000000,2017,AMD,GPU,16 nm
+"Xbox One X (Project Scorpio) main SoC (64-bit, SIMD, caches)",7000000000,2017,AMD,CPU,16 nm
+"Xeon Platinum 8180 (28-core 64-bit, SIMD, caches)",8000000000,2017,Intel,CPU,14 nm
+"POWER9 (64-bit, SIMD, caches)",8000000000,2017,IBM,CPU,14 nm
+IBM z14 Storage Controller (64-bit),9700000000,2017,IBM,CPU,14 nm
+Vega 10 GCN5,12500000000,2017,AMD,GPU,14 nm
+"Centriq 2400 (64/32-bit, SIMD, caches)",18000000000,2017,Qualcomm,CPU,10 nm
+"AMD Epyc (32-core 64-bit, SIMD, caches)",19200000000,2017,AMD,CPU,14 nm
+GV100 Volta,21100000000,2017,Nvidia,GPU,12 nm
+"HiSilicon Kirin 710 (octa-core ARM64 ""mobile SoC"", SIMD, caches)",5500000000,2018,Huawei,CPU,12 nm
+"Qualcomm Snapdragon 855 (octa-core 64/32-bit ARM64 ""mobile SoC"", SIMD, caches)",6700000000,2018,Qualcomm,CPU,7 nm
+"Apple A12 Bionic (hexa-core ARM64 ""mobile SoC"", SIMD, caches)",6900000000,2018,Apple,CPU,7 nm
+"HiSilicon Kirin 980 (octa-core ARM64 ""mobile SoC"", SIMD, caches)",6900000000,2018,Huawei,CPU,7 nm
+"Qualcomm Snapdragon 8cx / SCX8180 (octa-core ARM64 ""mobile SoC"", SIMD, caches)",8500000000,2018,Qualcomm,CPU,7 nm
+"Fujitsu A64FX (64/32-bit, SIMD, caches)",8786000000,2018,Fujitsu,CPU,7 nm
+Tegra Xavier SoC (64/32-bit),9000000000,2018,Nvidia,CPU,12 nm
+"Apple A12X Bionic (octa-core 64/32-bit ARM64 ""mobile SoC"", SIMD, caches)",10000000000,2018,Apple,CPU,7 nm
+TU106 Turing,10800000000,2018,Nvidia,GPU,12 nm
+Vega 20 GCN5,13230000000,2018,AMD,GPU,7 nm
+TU104 Turing,13600000000,2018,Nvidia,GPU,12 nm
+TU102 Turing,18600000000,2018,Nvidia,GPU,12 nm
+AMD Zen 2 core (0.5 MB L2 + 4 MB L3 cache),475000000,2019,AMD,CPU,7 nm
+"AMD Zen 2 CCX (core complex: 4 cores, 16 MB L3 cache)",1900000000,2019,AMD,CPU,7 nm
+AMD Zen 2 client I/O die,2090000000,2019,AMD,CPU,12 nm
+"AMD Zen 2 CCD (core complex die: 8 cores, 32 MB L3 cache)",3800000000,2019,AMD,CPU,7 nm
+TU117 Turing,4700000000,2019,Nvidia,GPU,12 nm
+"AMD Ryzen 7 3700X (64-bit, SIMD, caches, I/O die)",5990000000,2019,AMD,CPU,7 & 12 nm (TSMC)
+Navi 14 RDNA,6400000000,2019,AMD,GPU,7 nm
+TU116 Turing,6600000000,2019,Nvidia,GPU,12 nm
+HiSilicon Kirin 990 4G,8000000000,2019,Huawei,CPU,7 nm
+AMD Zen 2 server I/O die,8340000000,2019,AMD,CPU,12 nm
+"Apple A13 (hexa-core 64-bit ARM64 ""mobile SoC"", SIMD, caches)",8500000000,2019,Apple,CPU,7 nm
+"IBM z15 CP chip (12 cores, 256 MB L3 cache)",9200000000,2019,IBM,CPU,14 nm
+AMD Zen 2 Renoir die,9800000000,2019,AMD,CPU,7 nm
+"AMD Ryzen 9 3900X (64-bit, SIMD, caches, I/O die)",9890000000,2019,AMD,CPU,7 & 12 nm (TSMC)
+HiSilicon Kirin 990 5G,10300000000,2019,Huawei,CPU,7 nm
+"Qualcomm Snapdragon 865 (octa-core 64/32-bit ARM64 ""mobile SoC"", SIMD, caches)",10300000000,2019,Qualcomm,CPU,7 nm
+Navi 10 RDNA,10300000000,2019,AMD,GPU,7 nm
+IBM z15 SC chip (960 MB L4 cache),12200000000,2019,IBM,CPU,14 nm
+"AWS Graviton2 (64-bit, 64-core ARM-based, SIMD, caches)",30000000000,2019,Amazon,CPU,7 nm
+"AMD Epyc Rome (64-bit, SIMD, caches)",39540000000,2019,AMD,CPU,7 & 12 nm (TSMC)
+"TI Jacinto TDA4VM (ARM A72, DSP, SRAM)",3500000000,2020,TI,CPU,16 nm
+"AMD Zen 3 CCX (core complex unit: 8 cores, 32 MB L3 cache)",4080000000,2020,AMD,CPU,7 nm
+AMD Zen 3 CCD (core complex die),4150000000,2020,AMD,CPU,7 nm
+"Apple A14 Bionic (hexa-core 64-bit ARM64 ""mobile SoC"", SIMD, caches)",11800000000,2020,Apple,CPU,5 nm
+HiSilicon Kirin 9000,15300000000,2020,Huawei,CPU,5 nm
+"Apple M1 (octa-core 64-bit ARM64 SoC, SIMD, caches)",16000000000,2020,Apple,CPU,5 nm
+GA104 Ampere,17400000000,2020,Nvidia,GPU,8 nm
+Arcturus CDNA,25600000000,2020,AMD,GPU,7 nm
+Navi 21 RDNA2,26800000000,2020,AMD,GPU,7 nm
+GA102 Ampere,28300000000,2020,Nvidia,GPU,8 nm
+GA100 Ampere,54200000000,2020,Nvidia,GPU,7 nm
+"Core 11th gen Rocket Lake (8-core 64-bit, SIMD, large caches)",6000000000,2021,Intel,CPU,14 nm +++ 14 nm
+GA107 Ampere,8700000000,2021,Nvidia,GPU,8 nm
+"AMD Ryzen 7 5800H (64-bit, SIMD, caches, I/O and GPU)",10700000000,2021,AMD,CPU,7 nm
+Navi 23 RDNA2,11060000000,2021,AMD,GPU,7 nm
+GA106 Ampere,12000000000,2021,Nvidia,GPU,8 nm
+Apple A15,15000000000,2021,Apple,CPU,5 nm
+Dimensity 9000 (ARM64 SoC),15300000000,2021,MediaTek,CPU,4 nm (TSMC N4)
+Navi 22 RDNA2,17200000000,2021,AMD,GPU,7 nm
+"Apple M1 Pro (10-core, 64-bit)",33700000000,2021,Apple,CPU,5 nm
+Power10 dual-chip module (30 SMT8 cores or 60 SMT4 cores),36000000000,2021,IBM,CPU,7 nm
+"Apple M1 Max (10-core, 64-bit)",57000000000,2021,Apple,CPU,5 nm
+Aldebaran CDNA2,58200000000,2021,AMD,GPU,6 nm
+Navi 24 RDNA2,5400000000,2022,AMD,GPU,6 nm
+Apple A16 (ARM64 SoC),16000000000,2022,Apple,CPU,4 nm
+"Qualcomm Snapdragon 8 Gen 2 (octa-core ARM64 ""mobile SoC"", SIMD, caches)",16000000000,2022,Qualcomm,CPU,4 nm
+Dimensity 9200 (ARM64 SoC),17000000000,2022,MediaTek,CPU,4 nm (TSMC N4P)
+"Apple M2 (octa-core 64-bit ARM64 SoC, SIMD, caches)",20000000000,2022,Apple,CPU,5 nm
+GA103 Ampere,22000000000,2022,Nvidia,GPU,8 nm
+"AMD Epyc 7773X (Milan-X) (multi-chip module, 64 cores, 768 MB L3 cache)",26000000000,2022,AMD,CPU,7 & 12 nm (TSMC)
+AD104 Ada Lovelace,35800000000,2022,Nvidia,GPU,4 nm
+"IBM Telum dual-chip module (2×8 cores, 2×256 MB cache)",45000000000,2022,IBM,CPU,7 nm (Samsung)
+AD103 Ada Lovelace,45900000000,2022,Nvidia,GPU,4 nm
+Navi 31 RDNA3,57700000000,2022,AMD,GPU,5 nm (GCD) 6 nm (MCD)
+AD102 Ada Lovelace,76300000000,2022,Nvidia,GPU,4 nm
+GH100 Hopper,80000000000,2022,Nvidia,GPU,4 nm
+AMD EPYC Genoa (4th gen/9004 series) 13-chip module (up to 96 cores and 384 MB (L3) + 96 MB (L2) cache),90000000000,2022,AMD,CPU,5 nm (CCD) 6 nm (IOD)
+"Apple M1 Ultra (dual-chip module, 2×10 cores)",114000000000,2022,Apple,CPU,5 nm
+HiSilicon Kirin 9000s,9510000000,2023,Huawei,CPU,7 nm
+Navi 33 RDNA3,13300000000,2023,AMD,GPU,6 nm
+Apple A17,19000000000,2023,Apple,CPU,3 nm
+"Apple M3 (octa-core 64-bit ARM64 SoC, SIMD, caches)",25000000000,2023,Apple,CPU,3 nm
+Navi 32 RDNA3,28100000000,2023,AMD,GPU,5 nm (GCD) 6 nm (MCD)
+"Apple M3 Pro (dodeca-core 64-bit ARM64 SoC, SIMD, caches)",37000000000,2023,Apple,CPU,3 nm
+"Apple M2 Pro (12-core 64-bit ARM64 SoC, SIMD, caches)",40000000000,2023,Apple,CPU,5 nm
+Sapphire Rapids quad-chip module (up to 60 cores and 112.5 MB of cache),44000000000,2023,Intel,CPU,10 nm ESF (Intel 7)
+"Apple M2 Max (12-core 64-bit ARM64 SoC, SIMD, caches)",67000000000,2023,Apple,CPU,5 nm
+AMD Epyc Bergamo (4th gen/97X4 series) 9-chip module (up to 128 cores and 256 MB (L3) + 128 MB (L2) cache),82000000000,2023,AMD,CPU,5 nm (CCD) 6 nm (IOD)
+"Apple M3 Max (16-core 64-bit ARM64 SoC, SIMD, caches)",92000000000,2023,Apple,CPU,3 nm
+Apple M2 Ultra (two M2 Max dies),134000000000,2023,Apple,CPU,5 nm
+"AMD Instinct MI300A (multi-chip module, 24 cores, 128 GB GPU memory + 256 MB (LLC/L3) cache)",146000000000,2023,AMD,CPU,"5 nm (CCD, GCD) 6 nm (IOD)"
+Aqua Vanjaram CDNA3,153000000000,2023,AMD,GPU,5 nm (GCD) 6 nm (MCD)
+"Apple M4 (deca-core 64-bit ARM64 SoC, SIMD, caches)",28000000000,2024,Apple,CPU,3 nm
+GB200 Grace Blackwell,208000000000,2024,Nvidia,GPU,4 nm
+HiSilicon Kirin 9030 Pro,15880000000,2025,Huawei,CPU,7 nm
+GB207 Blackwell,16900000000,2025,Nvidia,GPU,4 nm
+GB206 Blackwell,21900000000,2025,Nvidia,GPU,4 nm
+"Qualcomm Snapdragon 8 Elite Gen 5 (octa-core ARM64 ""mobile SoC"", SIMD, caches)",24000000000,2025,Qualcomm,CPU,3 nm
+Navi 44 RDNA4,29700000000,2025,AMD,GPU,4 nm
+GB205 Blackwell,31100000000,2025,Nvidia,GPU,4 nm
+GB203 Blackwell,45600000000,2025,Nvidia,GPU,4 nm
+Navi 48 RDNA4,53900000000,2025,AMD,GPU,4 nm
+GB202 Blackwell,92200000000,2025,Nvidia,GPU,4 nm
+"NVIDIA Vera (multi-chip module, 88-cores 64-bit Armv9.2, 176MB L2 + 162MB L3 cache)",227000000000,2026,Nvidia,CPU,3 nm
+GR200 Rubin,336000000000,2026,Nvidia,GPU,3 nm

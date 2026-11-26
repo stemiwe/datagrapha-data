@@ -1,0 +1,79 @@
+date,kind,title,detail
+1971-11-15,arcade,Computer Space,The first commercial arcade game
+1972-09-01,console,Magnavox Odyssey,The first home video game console
+1972-11-29,arcade,Pong (Atari),The first big arcade hit
+1975-12-01,console,Home Pong,Pong comes home (sold at Sears)
+1976-11-01,console,Fairchild Channel F,First console with game cartridges
+1977-06-10,pc,Apple II,Home computers arrive
+1977-09-11,console,Atari 2600,Cartridge console for the masses
+1978-06-01,arcade,Space Invaders,Start of the golden age of arcades
+1980-04-28,handheld,Game & Watch,Nintendo's first handheld games
+1980-05-22,arcade,Pac-Man,The most famous arcade game ever
+1981-07-09,arcade,Donkey Kong,"Debut of ""Jumpman"", later Mario"
+1982-08-01,pc,Commodore 64,Best-selling home computer ever
+1982-12-01,console,E.T. the Extra-Terrestrial,Rushed flop; cartridges buried in 1983
+1983-06-01,industry,Video game crash,US console market collapses by ~97%
+1983-07-15,console,Famicom (Japan),Nintendo's first cartridge console
+1984-06-06,pc,Tetris (Moscow),Spreads on copied floppies across USSR
+1985-07-23,pc,Commodore Amiga,16-bit home computer
+1985-10-18,console,NES (North America),Nintendo revives the console market
+1985-09-13,console,Super Mario Bros.,Pack-in with millions of NES consoles
+1987-09-01,piracy,Home computer piracy,C64/Amiga games copied far more than sold
+1988-10-29,console,Sega Mega Drive / Genesis,The 16-bit console war begins
+1989-04-21,handheld,Game Boy,Bundled with Tetris in the West
+1990-11-21,console,Super Famicom / SNES,Super Mario World as pack-in
+1991-06-23,console,Sonic the Hedgehog,Sega's mascot takes on Mario
+1992-05-05,pc,Wolfenstein 3D,The first-person shooter is born
+1992-08-01,3d,Virtua Racing,Polygon 3D graphics hit the arcades
+1993-03-01,3d,Star Fox,3D on the SNES with the Super FX chip
+1993-09-24,pc,Myst,CD-ROM era: best-selling PC game of the 90s
+1993-12-10,piracy,Doom (shareware),"Est. 10M+ installs by 1995, few sold"
+1994-12-03,console,PlayStation (Japan),Sony enters with CD-ROM games
+1995-08-24,pc,Windows 95,PC gaming goes mainstream (DirectX)
+1996-02-27,handheld,Pokémon Red and Green,"Game Freak's ""Pocket Monsters"""
+1996-06-22,3d,Quake,Fully 3D world and online multiplayer
+1996-06-23,3d,Nintendo 64 + Super Mario 64,Analog stick and free 3D movement
+1996-10-07,3d,3dfx Voodoo,3D graphics cards for the PC
+1997-01-31,console,Final Fantasy VII,JRPGs go global on PlayStation
+1998-03-31,pc,StarCraft,Starts South Korea's PC bang boom
+1998-11-19,pc,Half-Life,Story-driven shooter; huge mod scene
+1999-06-19,pc,Counter-Strike,A Half-Life mod becomes a giant
+2000-02-04,pc,The Sims,Best-selling PC game for years
+2000-03-04,console,PlayStation 2,Best-selling console ever (160M)
+2001-10-22,3d,GTA III,The open-world 3D sandbox
+2001-11-15,console,Xbox + Halo,Microsoft enters the console market
+2003-09-12,steam,Steam launches,Valve's update tool for its own games
+2004-11-16,steam,Half-Life 2 needs Steam,Steam becomes a game store
+2004-11-21,handheld,Nintendo DS,Touch screen handheld; 154M sold
+2004-11-23,pc,World of Warcraft,The biggest subscription MMO
+2005-11-22,console,Xbox 360,HD consoles and online play
+2006-11-11,console,PlayStation 3,Blu-ray console
+2006-11-19,console,Wii + Wii Sports,Motion controls reach non-gamers
+2007-06-29,mobile,iPhone,Touch screen smartphones
+2008-07-10,mobile,App Store,Mobile games become a mass market
+2008-09-07,piracy,Spore,"Most pirated game of 2008 (1.7M, DRM)"
+2009-05-17,pc,Minecraft (first version),Indie game by Markus Persson
+2009-12-10,mobile,Angry Birds,The first mobile megahit
+2009-12-20,piracy,Call of Duty: MW2,Most pirated game of 2009 (4.1M)
+2011-02-26,handheld,Nintendo 3DS,3D handheld without glasses
+2011-05-16,steam,Terraria,Steam's indie boom
+2011-11-21,piracy,Gabe Newell (Valve),"""Piracy is a service problem"""
+2012-05-15,piracy,The Witcher 2,CD Projekt: est. 4.5M pirated copies
+2012-08-30,steam,Steam Greenlight,Players vote indie games onto Steam
+2013-03-20,steam,Steam Early Access,Buy games while they're developed
+2013-09-17,console,GTA V,$1 billion in 3 days
+2013-11-15,console,PlayStation 4,Best-selling console of its era
+2014-09-15,industry,Microsoft buys Mojang,Minecraft for $2.5 billion
+2014-10-01,piracy,Denuvo DRM,Anti-tamper to stop day-one cracks
+2017-03-03,console,Nintendo Switch,Home console you can take along
+2017-03-23,steam,PUBG (Early Access),Battle royale craze on Steam
+2017-07-25,industry,Fortnite,Free-to-play: billions but no sales
+2018-12-06,pc,Epic Games Store,A rival to Steam
+2020-03-15,industry,COVID-19 lockdowns,Gaming boom while people stay home
+2020-03-20,console,Animal Crossing: New Horizons,The lockdown game
+2020-11-12,console,PS5 and Xbox Series X|S,A new console generation
+2022-02-25,steam,Steam Deck,Valve's handheld gaming PC
+2023-10-13,industry,Microsoft buys Activision,$69 billion; biggest deal ever
+2024-08-20,steam,Black Myth: Wukong,China's first global AAA hit
+2025-06-05,console,Nintendo Switch 2,The Switch successor
+2025-10-01,record,Minecraft: #1 single game,Tetris line sums 100s of versions

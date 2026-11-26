@@ -1,0 +1,86 @@
+year,title,text,city,kind,ref
+-3500,Uruk: the first city,"Uruk in Mesopotamia grows into perhaps the first true city; writing appears there around 3200 BC.",Uruk,rise,Uruk
+-3100,Egypt unified,"Upper and Lower Egypt are united; Memphis becomes the capital of the new kingdom.",Memphis,rise,Memphis (Egypt)
+-2600,Indus Valley cities,"Harappa and Mohenjo-daro flourish with grid streets, brick houses and covered drains.",Mohenjo-daro,rise,Indus Valley Civilisation
+-2334,Sargon of Akkad,"Sargon founds the Akkadian Empire, the first to unite all the city-states of Mesopotamia.",Akkad,conquest,Sargon of Akkad
+-2112,Ur rules Sumer,"Ur-Nammu makes Ur the capital of Sumer again and builds its great ziggurat.",Ur,rise,Third Dynasty of Ur
+-1754,Hammurabi's Babylon,"Hammurabi makes Babylon the capital of an empire and issues his famous law code.",Babylon,rise,Code of Hammurabi
+-1650,Hyksos at Avaris,"Foreign Hyksos kings rule northern Egypt from Avaris in the Nile Delta.",Pi-Ramesses,conquest,Hyksos
+-1400,Thebes at its height,"Thebes, with the temples of Karnak and Luxor, is the religious capital of New Kingdom Egypt.",Thebes,rise,Thebes (Egypt)
+-1279,Ramesses II,"Ramesses II builds his new capital Pi-Ramesses on the site of old Avaris.",Pi-Ramesses,rise,Pi-Ramesses
+-1180,Bronze Age collapse,"Within a few decades many cities of the eastern Mediterranean are destroyed or abandoned.",,fall,Late Bronze Age collapse
+-1046,Zhou dynasty,"The Zhou overthrow the Shang and rule China from Haojing, near today's Xi'an.",Xi'an,conquest,Zhou dynasty
+-771,Zhou move east,"Haojing is sacked; the Zhou court moves east to Luoyang.",Luoyang,fall,Eastern Zhou
+-753,Rome founded,"According to legend, Romulus founds Rome in 753 BC.",Rome,founding,Founding of Rome
+-612,Fall of Nineveh,"Babylonians and Medes destroy Nineveh, the capital of the Assyrian Empire.",Nineveh,fall,Battle of Nineveh (612 BC)
+-605,Nebuchadnezzar's Babylon,"Nebuchadnezzar II rebuilds Babylon with the Ishtar Gate; it may be the largest city on Earth.",Babylon,rise,Nebuchadnezzar II
+-539,Persia takes Babylon,"Cyrus the Great of Persia captures Babylon and makes it part of his empire.",Babylon,conquest,Fall of Babylon
+-432,Golden age of Athens,"Under Pericles, Athens leads the Greek world; the Parthenon is finished in 432 BC.",Athens,rise,Parthenon
+-331,Alexandria founded,"Alexander the Great founds Alexandria; it becomes the greatest city of the Hellenistic world.",Alexandria,founding,Alexandria
+-300,Maurya capital,"Pataliputra, capital of the Maurya Empire, may be the largest city in the world.",Patna,rise,Pataliputra
+-221,China unified,"Qin Shi Huang unites China for the first time and rules from Xianyang.",Xianyang,conquest,Qin dynasty
+-202,Han capital Chang'an,"The Han dynasty is founded; its new capital Chang'an is built next to ruined Xianyang.",Xi'an,rise,Chang'an
+-146,Carthage destroyed,"Rome razes Carthage at the end of the Third Punic War.",Carthage,fall,Third Punic War
+-27,Augustus' Rome,"Augustus becomes the first Roman emperor; Rome grows toward a million people.",Rome,rise,Augustus
+25,Eastern Han,"The restored Han dynasty moves its capital east to Luoyang.",Luoyang,rise,Eastern Han
+165,Antonine Plague,"A pandemic sweeps the Roman Empire from 165 AD and kills millions.",Rome,disaster,Antonine Plague
+200,Teotihuacan,"Teotihuacan, with its Pyramid of the Sun, is the largest city in the Americas.",Teotihuacan,rise,Teotihuacan
+330,Constantinople,"Constantine makes Byzantium his new capital and renames it Constantinople.",Istanbul,founding,Constantinople
+410,Sack of Rome,"The Visigoths under Alaric sack Rome; the city keeps shrinking for centuries.",Rome,fall,Sack of Rome (410)
+476,End of Western Rome,"The last Western Roman emperor, Romulus Augustulus, is deposed.",Rome,fall,Fall of the Western Roman Empire
+541,Plague of Justinian,"Bubonic plague hits Constantinople in 541-542 and kills a large share of its people.",Istanbul,disaster,Plague of Justinian
+582,Sui build a new capital,"The Sui build a vast planned capital at Chang'an, later the Tang capital.",Xi'an,rise,Chang'an
+618,Tang dynasty,"Under the Tang, Chang'an may be the largest city in the world, near a million people.",Xi'an,rise,Tang dynasty
+637,Fall of Ctesiphon,"Arab armies take Ctesiphon, the Sasanian Persian capital.",Ctesiphon,conquest,Ctesiphon
+762,Baghdad founded,"Caliph al-Mansur founds Baghdad, the Round City; it soon becomes one of the largest cities.",Baghdad,founding,Baghdad
+794,Heian-kyo,"Japan's capital moves to Heian-kyo, today's Kyoto.",Kyoto,founding,Heian-kyō
+836,Samarra,"The Abbasid caliphs move their capital from Baghdad to Samarra until 892.",Samarra,rise,Samarra
+929,Caliphate of Cordoba,"Abd al-Rahman III declares a caliphate; Cordoba becomes the largest city in Europe.",Cordoba,rise,Caliphate of Córdoba
+960,Song dynasty,"The Song make Kaifeng their capital; it grows into the largest city in the world.",Kaifeng,rise,Kaifeng
+969,Cairo founded,"The Fatimids found Cairo next to the old capital Fustat.",Cairo,founding,Cairo
+1025,Chola capital,"Rajendra I founds Gangaikonda Cholapuram after his campaign to the Ganges.",Gangaikonda Cholapuram,founding,Gangaikonda Cholapuram
+1127,Fall of Kaifeng,"Jurchen Jin troops take Kaifeng; the Song court flees south.",Kaifeng,fall,Jingkang incident
+1138,Hangzhou capital,"Hangzhou, then called Lin'an, becomes the Southern Song capital.",Hangzhou,rise,Hangzhou
+1150,Angkor Wat,"Suryavarman II completes Angkor Wat; Angkor is the largest pre-industrial city by area.",Angkor,rise,Angkor Wat
+1215,Mongols take Zhongdu,"Genghis Khan's armies sack Zhongdu, the Jin capital at today's Beijing.",Beijing,conquest,Battle of Zhongdu
+1221,Merv destroyed,"The Mongols destroy Merv, one of the largest cities of its time.",Merv,fall,Merv
+1258,Sack of Baghdad,"The Mongols sack Baghdad and end the Abbasid Caliphate.",Baghdad,fall,Siege of Baghdad (1258)
+1272,Khanbaliq,"Kublai Khan makes Khanbaliq (Dadu), at today's Beijing, the capital of the Yuan dynasty.",Beijing,rise,Khanbaliq
+1276,Hangzhou falls,"The Mongols take Hangzhou without a fight; Marco Polo later praises its size and wealth.",Hangzhou,conquest,Hangzhou
+1324,Mansa Musa in Cairo,"Mali's ruler passes through Cairo on his hajj with so much gold that its price falls there.",Cairo,tidbit,Mansa Musa
+1325,Tenochtitlan founded,"The Mexica found Tenochtitlan on an island in Lake Texcoco.",Mexico City,founding,Tenochtitlan
+1336,Vijayanagara,"The Vijayanagara Empire is founded; its capital grows into one of the largest cities.",Vijayanagara,founding,Vijayanagara
+1347,Black Death,"The Black Death kills perhaps a third to half of Europe's people by 1351.",,disaster,Black Death
+1368,Ming in Nanjing,"The Ming dynasty makes Nanjing its capital and surrounds it with huge walls.",Nanjing,rise,Nanjing
+1421,Beijing capital again,"Emperor Yongle moves the Ming capital to Beijing and its new Forbidden City.",Beijing,rise,Forbidden City
+1438,Inca Cusco,"Pachacuti makes Cusco the capital of the fast-growing Inca Empire.",,rise,Pachacuti
+1453,Fall of Constantinople,"The Ottomans under Mehmed II conquer Constantinople and make it their capital.",Istanbul,conquest,Fall of Constantinople
+1521,Fall of Tenochtitlan,"Cortes and his allies conquer Tenochtitlan; Mexico City is built on its ruins.",Mexico City,conquest,Fall of Tenochtitlan
+1565,Battle of Talikota,"Vijayanagara is defeated; its capital is sacked and abandoned.",Vijayanagara,fall,Battle of Talikota
+1598,Isfahan,"Shah Abbas I makes Isfahan the Safavid capital; Persians call it 'half the world'.",Isfahan,rise,Isfahan
+1603,Tokugawa Edo,"Tokugawa Ieyasu rules Japan from Edo; it grows to about a million people in the 1700s.",Tokyo,rise,Edo
+1644,Qing take Beijing,"The Manchu Qing dynasty takes Beijing, which stays the capital of China.",Beijing,conquest,Qing dynasty
+1666,Great Fire of London,"Fire destroys most of the City of London; it is rebuilt in brick and stone.",London,disaster,Great Fire of London
+1760,Industrial Revolution,"Steam power and factories take off in Britain; towns like Manchester boom.",Manchester,tech,Industrial Revolution
+1825,London overtakes Beijing,"Around 1825 London becomes the largest city in the world.",London,milestone,London
+1830,Steam railways,"The Liverpool and Manchester Railway opens, the first intercity line run by steam trains.",Manchester,tech,Liverpool and Manchester Railway
+1853,Taiping Rebellion,"Rebels take Nanjing; the war (1850-64) ruins Nanjing, Suzhou and Hangzhou and kills millions.",Nanjing,disaster,Taiping Rebellion
+1863,First underground line,"The Metropolitan Railway opens in London, the world's first underground railway.",London,tech,Metropolitan Railway
+1868,Edo becomes Tokyo,"With the Meiji Restoration Edo is renamed Tokyo and becomes Japan's capital.",Tokyo,rise,Meiji Restoration
+1898,Greater New York,"Manhattan, Brooklyn and three more boroughs merge into one City of Greater New York.",New York,milestone,City of Greater New York
+1913,Haber-Bosch process,"Industrial ammonia synthesis starts; synthetic fertiliser later feeds billions.",,tech,Haber process
+1923,Great Kanto earthquake,"An earthquake and fires destroy much of Tokyo and Yokohama; over 100,000 people die.",Tokyo,disaster,1923 Great Kantō earthquake
+1925,New York overtakes London,"Around 1925 New York becomes the largest city in the world.",New York,milestone,New York City
+1945,Tokyo in ruins,"US air raids burn much of Tokyo; by late 1945 its population has roughly halved.",Tokyo,disaster,Bombing of Tokyo
+1955,Tokyo the largest,"In the 1950s Tokyo overtakes New York as the world's largest urban area.",Tokyo,milestone,Greater Tokyo Area
+1960,Lagos takes off,"Nigeria becomes independent; Lagos grows from about 0.3 million in 1950 to over 12 million.",Lagos,rise,Lagos
+1965,Green Revolution,"High-yield crops boost food output in Asia and Latin America; populations soar.",,tech,Green Revolution
+1966,Kinshasa,"Leopoldville is renamed Kinshasa; it grows into one of Africa's largest cities.",Kinshasa,rise,Kinshasa
+1971,Bangladesh independent,"Dhaka becomes the capital of independent Bangladesh and starts its rapid growth.",Dhaka,rise,Dhaka
+1978,Reform and opening up,"Deng Xiaoping's reforms start China's huge migration from villages to cities.",,rise,Reform and opening up
+1980,Shenzhen special zone,"China makes Shenzhen a special economic zone; a border town becomes a megacity.",Shenzhen,rise,Shenzhen
+1991,India opens up,"Economic reforms speed up India's urban growth; Delhi becomes a megacity.",Delhi,rise,Economic liberalisation in India
+2007,Urban majority,"For the first time more people live in towns and cities than in the countryside.",,milestone,Urbanization
+2022,8 billion people,"The world's population reaches 8 billion (UN estimate for 15 November 2022).",,milestone,World population
+2024,Jakarta's successor,"Indonesia starts moving its capital from sinking Jakarta to Nusantara on Borneo.",Jakarta,fall,Nusantara (city)
+2025,Who is the largest?,"It depends on where a city ends: counted as one built-up area, the Pearl River Delta around Guangzhou and Shenzhen passes Tokyo; the UN's new method puts Jakarta first.",Guangzhou,milestone,Pearl River Delta Metropolitan Region
